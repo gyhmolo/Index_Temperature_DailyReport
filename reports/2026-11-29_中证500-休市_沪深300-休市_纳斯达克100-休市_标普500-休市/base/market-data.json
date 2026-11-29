@@ -1,0 +1,232 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T04:58:44Z",
+  "title": "休市日新闻与精读",
+  "marketDay": {
+    "aShare": false,
+    "description": "2026年11月29日为星期日，沪深交易所周末休市。本期收录截至北京时间午间可核验的重要新闻和好文精读。"
+  },
+  "advice": {
+    "book": "非交易日结构兼容字段，不渲染。",
+    "principle": "非交易日结构兼容字段，不渲染。",
+    "do": "非交易日结构兼容字段，不渲染。",
+    "dont": "非交易日结构兼容字段，不渲染。",
+    "context": "非交易日结构兼容字段，不渲染。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "closed",
+      "action": "休市",
+      "dataDate": null,
+      "expectedDataDate": null,
+      "source": "沪深交易所年度休市安排与日报非交易日规则",
+      "metricDefinition": "周末结构兼容，不抓取或计算估值",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [],
+      "observations": [],
+      "pe": null,
+      "pePercentile": null,
+      "pb": null,
+      "pbPercentile": null,
+      "temperature": null,
+      "reason": "非交易日占位，不作市场判断。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "closed",
+      "action": "休市",
+      "dataDate": null,
+      "expectedDataDate": null,
+      "source": "沪深交易所年度休市安排与日报非交易日规则",
+      "metricDefinition": "周末结构兼容，不抓取或计算估值",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [],
+      "observations": [],
+      "pe": null,
+      "pePercentile": null,
+      "pb": null,
+      "pbPercentile": null,
+      "temperature": null,
+      "reason": "非交易日占位，不作市场判断。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "closed",
+      "action": "休市",
+      "dataDate": null,
+      "expectedDataDate": null,
+      "source": "沪深交易所年度休市安排与日报非交易日规则",
+      "metricDefinition": "周末结构兼容，不抓取或计算估值",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [],
+      "observations": [],
+      "pe": null,
+      "pePercentile": null,
+      "pb": null,
+      "pbPercentile": null,
+      "temperature": null,
+      "reason": "非交易日占位，不作市场判断。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "closed",
+      "action": "休市",
+      "dataDate": null,
+      "expectedDataDate": null,
+      "source": "沪深交易所年度休市安排与日报非交易日规则",
+      "metricDefinition": "周末结构兼容，不抓取或计算估值",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [],
+      "observations": [],
+      "pe": null,
+      "pePercentile": null,
+      "pb": null,
+      "pbPercentile": null,
+      "temperature": null,
+      "reason": "非交易日占位，不作市场判断。"
+    }
+  ],
+  "events": [
+    {
+      "market": "中国｜存款制度",
+      "headline": "个人大额存单认购起点将下调",
+      "implication": "事实：人民银行11月27日公布《大额存单管理办法》，自2027年3月21日起施行，个人认购最低金额从20万元降到10万元。推断：调整的是进入这类银行存款产品所需的最低金额，覆盖范围可能扩大。不能据此判断：起点并不决定机构发行利率、提前支取条件或实际可认购额度，新规也尚未生效。",
+      "url": "https://www.jcgov.gov.cn/dtxx/zxts/202611/t20261128_2417090.shtml"
+    },
+    {
+      "market": "中国｜物流需求",
+      "headline": "前十个月社会物流总额同比增长4.8%",
+      "implication": "事实：中国物流与采购联合会11月28日发布，1—10月全国社会物流总额312.4万亿元，同比增长4.8%；10月高技术制造业物流需求同比增长17.6%。推断：货物进入物流过程的需求有行业差异，高技术制造业增长较快。不能据此判断：累计总量与单月分项不是同一时间口径；物流总额也不是物流企业收入或利润。",
+      "url": "https://www.jcgov.gov.cn/dtxx/gwyyw/202611/t20261129_2417105.shtml"
+    },
+    {
+      "market": "美国与中国｜进口制度",
+      "headline": "美国对华加征关税措施仍处征询阶段",
+      "implication": "事实：美国贸易代表办公室11月25日发布对华301拟议措施，对部分豁免情形以外的中国商品提出加征关税，并公开征求意见，书面意见截止日为2027年1月5日；中国商务部11月26日表示反对。推断：若方案落地，适用商品的进口成本与供货合同可能受影响。不能据此判断：目前是提案，最终税率、范围和生效时间不能当作已确定成本。",
+      "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/China%20FRN.pdf"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-11-29:539476824",
+    "sourceType": "book",
+    "title": "加薪之后留下了多少钱",
+    "sourceName": "《简单致富2》",
+    "author": "J.L. 柯林斯",
+    "locator": "第3章「储蓄」，PDF 56–80 页；加薪案例见 PDF 69–70 页",
+    "sourceUrl": "#local-source-not-published",
+    "sourceLabel": "打开本地原书",
+    "summary": "全章关注收入增加后能否形成持续盈余。作者用储蓄与开支的关系解释为什么高薪不必然带来财务余地，后半章则用职业增长、消费取舍和跨地区生活等不同案例展示形成盈余的条件。今天选取加薪案例，区分总储蓄率和新增收入留存率。",
+    "takeaways": [
+      "对照案例里，教师家庭扩大收入来源并约束固定开支，工程师家庭则在债务减轻后把部分工资增长留在盈余里。储蓄来自收入和支出的共同变化，不只是一项消费削减。",
+      "章节后半的预算弹性和消费感受案例指出，健康、关系和体验的支出可以有真实价值；住房、保障和家庭阶段的差别，也会改变盈余空间。",
+      "章内财务独立年限依赖回报、支取及债务等假设。案例是经验叙述，不能作为家庭储蓄标准或成功概率。"
+    ],
+    "fit": [
+      "FIRE 与现金流",
+      "家庭财务",
+      "区分收入水平和收入变化",
+      "识别历史案例边界"
+    ],
+    "concept": {
+      "title": "新增收入留存率",
+      "explanation": "新增收入留存率描述新增税后收入中有多少留下来，可用同口径的储蓄增加额除以税后收入增加额。总储蓄率看全部收入的去向；这个比率只看两期之间多出来的部分。",
+      "applicability": "只有税后收入增加且两期覆盖时长、收入、支出与储蓄口径可比时，才便于解释。一次性奖金、搬家和医疗支出会影响观察。书中的美国雇主退休计划、罗斯个人退休账户、州税和医疗保险属于当地制度；中国的到手工资、社保、公积金与个人养老金有自己的口径，不能直接等同。",
+      "misconception": "加薪幅度不等于储蓄率提高的百分点；留存率也不证明加薪是储蓄变化的唯一原因。账户之间转账不是新增储蓄，书中比例不是统一及格线。"
+    },
+    "quote": "如果保持支出不变",
+    "application": "大额存单新规改变的是特定银行产品的参与门槛，章内讨论的是新增收入如何形成盈余。前者是已经形成资金后的制度条件，后者是家庭现金流的结果，两者不能互相替代。",
+    "dont": "常见误读是把书中个别家庭的比例、退休年限或美国税收优惠当作中国家庭的通用结论。",
+    "images": [
+      {
+        "filename": "reading-incremental-savings.png",
+        "alt": "一幅插图：工资信封流出的蓝色纸片分向住房与食物所代表的支出，以及储蓄罐",
+        "caption": "同一笔新增收入可以分别成为新增开支和新增盈余。插图展示去向，不表示真实金额、指定比例或收益。",
+        "steps": [
+          "信封中的蓝色纸片只代表本期比上期多出的收入。",
+          "通向住房与食物的一支代表同步增加的支出，包括必要支出的变化。",
+          "流进罐中的一支代表剩余的新增盈余；纸片数量和水道宽度不对应比例。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "上海证券交易所：年度休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2026年",
+      "metricDefinition": "节假日休市及部分周末安排"
+    },
+    {
+      "label": "深圳证券交易所：关于2026年部分节假日休市安排的通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2025-12-22发布，适用2026年",
+      "metricDefinition": "年度节假日休市与交收安排"
+    },
+    {
+      "label": "上海证券交易所：2026年修订交易规则",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2026-07-06生效",
+      "metricDefinition": "周一至周五为交易日"
+    },
+    {
+      "label": "深圳证券交易所：2026年修订交易规则",
+      "url": "https://docs.static.szse.cn/www/lawrules/rule/trade/W020260424690713155663.pdf",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2026年规则修订",
+      "metricDefinition": "交易日与休市限制"
+    },
+    {
+      "label": "晋城市人民政府转载：人民银行公布大额存单管理办法",
+      "url": "https://www.jcgov.gov.cn/dtxx/zxts/202611/t20261128_2417090.shtml",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2026-11-27公布，2027-03-21生效",
+      "metricDefinition": "第七条个人认购最低金额；与原20万元起点比较，不是发行利率"
+    },
+    {
+      "label": "晋城市人民政府转载中国政府网：前十个月物流需求",
+      "url": "https://www.jcgov.gov.cn/dtxx/gwyyw/202611/t20261129_2417105.shtml",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2026-11-29转载，数据由中物联2026-11-28发布",
+      "metricDefinition": "全国1—10月总额及10月高技术制造业物流需求分项同比"
+    },
+    {
+      "label": "美国贸易代表办公室：对华拟议措施征询通知",
+      "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/China%20FRN.pdf",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2026-11-25公布",
+      "metricDefinition": "301调查拟议措施、列明部分豁免，书面意见期限；不是已实施关税"
+    },
+    {
+      "label": "商务部：2026年11月26日例行新闻发布会",
+      "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "2026-11-26",
+      "metricDefinition": "中方回应，非最终经济效果"
+    },
+    {
+      "label": "《简单致富2》：储蓄",
+      "url": "#local-source-not-published",
+      "accessedAt": "2026-11-29T04:58:44Z",
+      "dataDate": "第3章，PDF 56–80 页",
+      "metricDefinition": "完整阅读；储蓄案例和年限为条件化叙述，不是成效保证"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}
