@@ -1,0 +1,307 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:01:27Z",
+  "title": "每日指数估值与行动提醒",
+  "marketDay": {
+    "aShare": true,
+    "description": "11月30日为A股交易日。四指数均使用11月27日已完成交易日估值；11月27日美股依官方日历提前收市。"
+  },
+  "advice": {
+    "book": "读书记忆：按付款日找最早的现金缺口（《简单致富2》第6、7章，PDF 137–140、162–165页）",
+    "principle": "家庭能否承担波动，要看该付款时能不能拿出现金，而不只看月底净额。后到账的收入不能补上此前的缺口，未使用的授信也不是自己的流动资金。",
+    "do": "把下月必需账单的到期日、可动用余额和已确认会到账的净收入列在同一张表上，标出首次可能缺钱的日期。把指数规则信号与这张短期支出表分开记录。",
+    "dont": "不要把未到账的收入、未用的授信或未确认可用的赎回款当作手头余额；不要把保证金门槛下调或美债收益率变化当成挪用近期支出资金的理由。",
+    "context": "市场事实：沪深北交易所下调融资保证金下限，制造业生产与新订单景气分化；美国十年期国债收益率较上个数据日上行。推断：这些信号描述市场约束或定价环境，不能改变一家人手中的可用余额和账单日期。指数规则仍只由PE分位触发。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-11-27",
+      "expectedDataDate": "2026-11-27",
+      "fetchedAt": "2026-11-30T05:00:01.432Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-27"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-27",
+          "pe": 26.9565,
+          "pb": 1.9738,
+          "fetchedAt": "2026-11-30T05:00:01.432Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 26.9565,
+      "pePercentile": 0.5804263565891473,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-11-28",
+      "pb": 1.9738,
+      "pbPercentile": 0.5532945736434108,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-11-28",
+      "temperature": 0.5668604651162791,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 58.0% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-11-27",
+      "expectedDataDate": "2026-11-27",
+      "fetchedAt": "2026-11-30T05:00:01.338Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-27"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-27",
+          "pe": 13.643,
+          "pb": 1.3554,
+          "fetchedAt": "2026-11-30T05:00:01.338Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 13.643,
+      "pePercentile": 0.6928294573643411,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-11-28",
+      "pb": 1.3554,
+      "pbPercentile": 0.26453488372093026,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-11-28",
+      "temperature": 0.4786821705426357,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 69.3% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-11-27",
+      "expectedDataDate": "2026-11-27",
+      "fetchedAt": "2026-11-30T05:00:01.377Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-27"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-27",
+          "pe": 25.1447,
+          "pb": 7.7913,
+          "fetchedAt": "2026-11-30T05:00:01.377Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 25.1447,
+      "pePercentile": 0.1254863813229572,
+      "peSampleCount": 514,
+      "peHistoryStartDate": "2016-11-28",
+      "pb": 7.7913,
+      "pbPercentile": 0.5126459143968871,
+      "pbSampleCount": 514,
+      "pbHistoryStartDate": "2016-11-28",
+      "temperature": 0.31906614785992216,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 12.5% 分位，命中“定投”区间。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-11-27",
+      "expectedDataDate": "2026-11-27",
+      "fetchedAt": "2026-11-30T05:00:01.666Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-27"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-27",
+          "pe": 22.4505,
+          "pb": 5.0781,
+          "fetchedAt": "2026-11-30T05:00:01.666Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 22.4505,
+      "pePercentile": 0.22965116279069767,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-11-28",
+      "pb": 5.0781,
+      "pbPercentile": 0.8265503875968992,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-11-28",
+      "temperature": 0.5281007751937985,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 23.0% 分位，命中“定投”区间。"
+    }
+  ],
+  "events": [
+    {
+      "market": "中国｜生产与需求",
+      "headline": "制造业生产回到扩张区间，新订单仍低于临界点",
+      "implication": "事实：国家统计局11月30日公布，11月制造业采购经理指数为49.4%，环比上升0.1个百分点；生产指数为50.5%，新订单指数为49.4%、与上月持平。推断：生产和订单分项方向不同，产量改善不等于企业接单普遍回暖。不能据此判断：这是企业对比上月的调查指标，不是产量或营业收入的增长率，也不能推算上市公司利润。",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+    },
+    {
+      "market": "中国｜交易制度",
+      "headline": "融资买入最低保证金比例调整生效",
+      "implication": "事实：11月30日起，沪深北交易所融资买入证券的最低保证金比例从100%调至80%。推断：这改变的是融资买入时的最低担保要求。不能据此判断：实际授信与保证金仍受券商风控约束，门槛降低不等于流入金额已增加，也不改变指数估值规则。",
+      "url": "https://star.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261122_10838649.shtml"
+    },
+    {
+      "market": "美国｜贴现率",
+      "headline": "十年期美国国债收益率较前一数据日上行",
+      "implication": "事实：按美国财政部固定期限国债收益率曲线，11月27日十年期为4.94%，前一数据日11月25日为4.85%。推断：其他条件不变时，把未来同一笔钱折算成今天价值所用的基准利率升高，现值会降低。不能据此判断：一日美债收益率变动不能推断联储下次决议、美股涨跌或个别企业融资成本。",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-11-30:858104490",
+    "sourceType": "blog",
+    "title": "退休目标要看每年缺多少钱",
+    "sourceName": "J.L. Collins Stock Series",
+    "author": "J.L. Collins",
+    "locator": "Stock Series Part VII｜官网全文，含历史演算、读者提问和补注",
+    "sourceUrl": "https://jlcollinsnh.com/2012/05/16/stocks-part-vii-can-everyone-really-retire-a-millionaire/",
+    "sourceLabel": "阅读官网原文",
+    "summary": "Collins 先用美国股市历史收益展示长期复利，再追问为什么相同的资产数字对不同家庭意义不同。文章的可迁移观点是，财务独立与持续支出有关，不由一个整数资产目标决定。原文例子依赖特定美国历史窗口、分红再投入及税费假设；关于全社会储蓄的讨论只是思想实验。",
+    "takeaways": [
+      "相同金额在不同家庭能承担的支出不同。必要支出及可持续的其他收入决定需由资产承担的部分；高收入不一定意味着低缺口。",
+      "持续支出降低时，在收入等其他条件不变的前提下，积累期可能留下更多盈余，退休后需要由投资承担的年度支出也可能下降。这是两条不同渠道。",
+      "文章的历史复利数字和固定支取假设只演示机制；忽略税费的名义回报既不能证明未来回报，也不能给出退休日期。"
+    ],
+    "fit": [
+      "FIRE 与现金流",
+      "指数长期投资",
+      "退休目标与年度支出",
+      "历史样本的适用范围"
+    ],
+    "concept": {
+      "title": "年度支出缺口",
+      "explanation": "年度支出缺口是预期年度开支减可持续的税后非投资收入，余额才由投资组合或其他资源承担。在简化情景中，资金目标等于年度缺口除以假设支取率；它是敏感性测算，不是安全承诺。",
+      "applicability": "比较时，支出和收入须使用同一购买力、币种与税后口径，并单列医疗、照护与一次性付款。美国原文的市场收益、社保与退休账户制度不能外推到中国。中国语境下需另看本地养老金、费用、税务、产品流动性，以及人民币支出与外币资产之间的差异。",
+      "misconception": "不能把名义存款数、历史回报率或文章的固定支取比率当安全线，也不能把年度平均缺口等同于每个付款日都不缺钱。"
+    },
+    "quote": "a million dollars is a very arbitrary goal.",
+    "application": "美国长期利率与A股保证金是外部价格和交易约束。财务独立测算回答资产应承担多少年度支出；本期还把视角缩到下月，检查哪天会出现余额不足，避免拿长期估算替代短期付款能力。",
+    "dont": "不要拿美国单一历史回报窗口、固定提款假设或他人的支出水平，替代按本地制度和自身现金流做的情景估算。",
+    "images": [
+      {
+        "filename": "reading-annual-spending-gap.png",
+        "alt": "两格并列，相同的储蓄罐旁分别放着薄和厚的账单",
+        "caption": "两只储蓄罐表示相同起点；账单厚薄表示不同的持续支出，不代表具体金额、储蓄比例或实际存续年数。",
+        "steps": [
+          "左格与右格先用同样的起始资产作比较。",
+          "若两者可持续的其他净收入相同，账单较厚的一格需要由资产承担的年度缺口更大。",
+          "总额只回答有多少钱；支出缺口说明资产承担多少开支，而付款日期还决定现金何时要可用。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "雪球基金：四指数PE/PB历史估值",
+      "url": "https://danjuanapp.com/djmodule/value-center",
+      "accessedAt": "2026-11-30T05:00:01.666Z",
+      "dataDate": "2026-11-27",
+      "metricDefinition": "四指数静态PE/PB；按约10年同源有效样本重算分位，估值脚本返回原样用于日报"
+    },
+    {
+      "label": "上海证券交易所年度休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "accessedAt": "2026-11-30T04:57:46Z",
+      "dataDate": "2026年",
+      "metricDefinition": "中美股票交易与节假日安排；美国11月27日提前结束常规交易"
+    },
+    {
+      "label": "深圳证券交易所年度休市安排",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-11-30T04:57:46Z",
+      "dataDate": "2026年",
+      "metricDefinition": "中美股票交易与节假日安排；美国11月27日提前结束常规交易"
+    },
+    {
+      "label": "Nasdaq 美国股票市场交易日历",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "accessedAt": "2026-11-30T04:57:46Z",
+      "dataDate": "2026年",
+      "metricDefinition": "中美股票交易与节假日安排；美国11月27日提前结束常规交易"
+    },
+    {
+      "label": "纽约证券交易所交易时间和假日日历",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessedAt": "2026-11-30T04:57:46Z",
+      "dataDate": "2026年",
+      "metricDefinition": "中美股票交易与节假日安排；美国11月27日提前结束常规交易"
+    },
+    {
+      "label": "国家统计局：11月中国采购经理指数",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+      "accessedAt": "2026-11-30T05:01:27Z",
+      "dataDate": "2026-11-30 09:30发布，调查期为11月",
+      "metricDefinition": "制造业PMI及生产和新订单分项；环比扩散指数，临界点50%"
+    },
+    {
+      "label": "上交所：沪深北交易所调整融资保证金比例",
+      "url": "https://star.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261122_10838649.shtml",
+      "accessedAt": "2026-11-30T05:01:27Z",
+      "dataDate": "2026-11-22公布，2026-11-30施行",
+      "metricDefinition": "融资买入保证金比例最低要求，不是融券或实际授信"
+    },
+    {
+      "label": "深交所：融资保证金比例等相关安排通知",
+      "url": "https://www.szse.cn/disclosure/notice/t20261122_623985.html",
+      "accessedAt": "2026-11-30T05:01:27Z",
+      "dataDate": "2026-11-22公布，2026-11-30施行",
+      "metricDefinition": "深证上〔2026〕1541号，最低标准及会员风险管理"
+    },
+    {
+      "label": "美国财政部：日度美国国债平价收益率曲线",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve",
+      "accessedAt": "2026-11-30T05:01:27Z",
+      "dataDate": "2026-11-27与2026-11-25（美东）",
+      "metricDefinition": "十年期固定期限名义平价收益率，非政策利率"
+    },
+    {
+      "label": "J.L. Collins Stock Series：Part VII",
+      "url": "https://jlcollinsnh.com/2012/05/16/stocks-part-vii-can-everyone-really-retire-a-millionaire/",
+      "accessedAt": "2026-11-30T05:01:27Z",
+      "dataDate": "2012年文章，正文含后续演算与补注",
+      "metricDefinition": "完整论证单元；历史名义回报与退休假设仅用于示例"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}

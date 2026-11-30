@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sourceReport": "daily/2026-11-30_中证500-持有_沪深300-持有_纳斯达克100-定投_标普500-定投/base",
+  "repository": "gyhmolo/Index_Temperature_DailyReport",
+  "branch": "main",
+  "publishedAt": "2026-11-30T05:04:05.193Z",
+  "localPathsRemoved": true,
+  "files": [
+    {
+      "path": "assets/feature-reading.css",
+      "sha256": "3bc2bcb4382728c8619f793422aa87c54c9c1cd066767ad8f786026dec2fb342",
+      "bytes": 2513
+    },
+    {
+      "path": "assets/reading-annual-spending-gap.png",
+      "sha256": "ccb2d50293b92967ba0c494c5a5b39c16a63b435a4925b01408478bec99cdbb3",
+      "bytes": 2609747
+    },
+    {
+      "path": "assets/report.css",
+      "sha256": "e8ab493b6e8c27622dd300ca8b51eb9749f03a1df49645621078f2be0f7c8adc",
+      "bytes": 5551
+    },
+    {
+      "path": "index.html",
+      "sha256": "7023ebb8863b7f904f9d68e2d841dd644d5e640439c787813955d4443add1cd0",
+      "bytes": 11961
+    },
+    {
+      "path": "market-data.json",
+      "sha256": "6222e6710b4647d58c1c7417d2eb0f9d4538dfc5c0bccb0305ef7207fb0c012b",
+      "bytes": 15750
+    },
+    {
+      "path": "sources.md",
+      "sha256": "df08a9f533d932d0716a0515cf6ec374abe5a702f1dba3896c439eee2da4d08a",
+      "bytes": 2945
+    },
+    {
+      "path": "summary.md",
+      "sha256": "c30f18860b4740547c1dc20540920635cea2ed301364458d3c20aad22ac88025",
+      "bytes": 2208
+    }
+  ]
+}
