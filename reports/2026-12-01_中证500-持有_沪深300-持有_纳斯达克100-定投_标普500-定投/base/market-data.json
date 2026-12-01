@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T05:06:56.760Z",
+  "title": "每日指数估值与行动提醒",
+  "marketDay": {
+    "aShare": true,
+    "description": "12月1日为A股交易日。四指数均使用11月30日最近已完成交易日的估值。"
+  },
+  "advice": {
+    "book": "《简单致富》第10、15章与《指数基金投资指南》第2、3章：分散看底层，不看产品数量",
+    "principle": "持有多只基金不等于多了一份分散。两只指数可能持有同一家企业；它在组合中的影响要把各份间接持仓合并看。",
+    "do": "把各指数的规则结果分开记录。若既有计划同时覆盖两只美股指数，拿同一日期的成份权重对照，标出共同持有的企业和行业；若已有对应基金，用产品披露复核实际持仓。",
+    "dont": "不要把两个定投信号当作加倍投入的理由，也不要因A股执法规则生效或美国地区订单转弱就改既定计划。信号不决定投入金额。",
+    "context": "中证500和沪深300是A股范围内不同的指数样本；纳斯达克100与标普500选择范围不同，却不彼此排斥。中国违规转让处罚规则和美国地区订单调查回答的分别是执法约束和当地需求，不衡量持仓之间是否重叠。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-11-30",
+      "expectedDataDate": "2026-11-30",
+      "fetchedAt": "2026-12-01T05:03:49.513Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-30"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-30",
+          "pe": 27.9652,
+          "pb": 2.0481,
+          "fetchedAt": "2026-12-01T05:03:49.513Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 27.9652,
+      "pePercentile": 0.6320388349514563,
+      "peSampleCount": 515,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 2.0481,
+      "pbPercentile": 0.6184466019417476,
+      "pbSampleCount": 515,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.625242718446602,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 63.2% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-11-30",
+      "expectedDataDate": "2026-11-30",
+      "fetchedAt": "2026-12-01T05:03:49.551Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-30"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-30",
+          "pe": 13.7117,
+          "pb": 1.3623,
+          "fetchedAt": "2026-12-01T05:03:49.551Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 13.7117,
+      "pePercentile": 0.7,
+      "peSampleCount": 515,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 1.3623,
+      "pbPercentile": 0.28446601941747574,
+      "pbSampleCount": 515,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.49223300970873785,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 70.0% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-11-30",
+      "expectedDataDate": "2026-11-30",
+      "fetchedAt": "2026-12-01T05:03:49.586Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-30"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-30",
+          "pe": 25.6101,
+          "pb": 7.9355,
+          "fetchedAt": "2026-12-01T05:03:49.586Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 25.6101,
+      "pePercentile": 0.15692007797270954,
+      "peSampleCount": 513,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 7.9355,
+      "pbPercentile": 0.5350877192982456,
+      "pbSampleCount": 513,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.3460038986354776,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 15.7% 分位，命中“定投”区间。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-11-30",
+      "expectedDataDate": "2026-11-30",
+      "fetchedAt": "2026-12-01T05:03:49.620Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-11-30"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-11-30",
+          "pe": 22.6744,
+          "pb": 5.1288,
+          "fetchedAt": "2026-12-01T05:03:49.620Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 22.6744,
+      "pePercentile": 0.23980582524271846,
+      "peSampleCount": 515,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 5.1288,
+      "pbPercentile": 0.8339805825242719,
+      "pbSampleCount": 515,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.5368932038834952,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 24.0% 分位，命中“定投”区间。"
+    }
+  ],
+  "events": [
+    {
+      "market": "中国｜交易制度",
+      "headline": "违规转让证券行政处罚实施规则生效",
+      "implication": "事实：证监会10月发布的规则自12月1日起施行，细化限制转让期内交易、违反卖出时点或数量及披露要求等行为的认定和处罚。推断：受限制股东及一致行动人能对照更明确的适用条件和处罚尺度。不能据此判断：这不改变所有投资者的交易条件，不能据此估算实际减持量或指数涨跌。",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7665425/content.shtml"
+    },
+    {
+      "market": "美国｜企业订单",
+      "headline": "达拉斯联储调查：得州制造业产出仍扩张，新订单转负",
+      "implication": "事实：达拉斯联储11月30日公布，11月得州制造业生产扩散指数从15.8降至4.4，新订单指数从9.3降至−1.0。推断：报告订单减少的受访企业略多于报告增加的，订单转弱若延续，可能影响当地工厂今后的开工和收入。不能据此判断：这是地区调查的回答差额，不是美国全国订单增速，不能推算某家公司利润。",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-01:3177381541",
+    "sourceType": "blog",
+    "title": "Why I Can’t Pick Winning Stocks, and You Can’t Either",
+    "sourceName": "J.L. Collins Stock Series",
+    "author": "J.L. Collins",
+    "locator": "官网文章，发布于 2011-06-02",
+    "sourceUrl": "https://jlcollinsnh.com/2011/06/02/why-i-cant-pick-winning-stocks-and-you-cant-either/",
+    "sourceLabel": "阅读官网原文",
+    "summary": "Collins 曾从一次选股获利推断自己有选股优势。进入研究机构后，他发现，就算分析师熟悉企业，公开消息也会被同行同时处理；公司自己的销售与利润预测也建立在不确定的订单假设上。他因此转向指数投资。文章是作者的经验和判断，不是对所有主动投资者的统计结论。",
+    "takeaways": [
+      "单笔大赚只说明结果好，不能区分运气与可重复的判断。",
+      "认识公司与预测股票回报是两回事：同一份披露会被许多参与者解读，价格还反映他们原先的预期。",
+      "公司预算层层汇总，未锁定的客户订单不会因为写进一份整齐的预测表就成为事实。"
+    ],
+    "fit": [
+      "长期指数投资",
+      "行为纪律",
+      "区分事实与预期"
+    ],
+    "concept": {
+      "title": "预期差",
+      "explanation": "预期差是新信息与定价前预期的差别。公司业绩增长却低于投资者先前的预期，股价仍可能下跌。反过来，结果不好但没有原先预期的那么差，也可能出现上涨。",
+      "applicability": "适用于讨论公开信息变化时，先找消息公布前可验证的预期，再比较口径和时间相同的实际值。不能从事后价格倒推出唯一预期。中美披露时点、交易时段与交易限制不同；境内跨境产品还受汇率、折溢价及申赎条款影响，不能拿基金盘中报价直接解释美国股票对消息的反应。",
+      "misconception": "好公司不等于任何价格都合算；坏消息不等于股价会下跌。指数分散降低个股风险，不能消除市场风险。"
+    },
+    "quote": "Hindsight is a beautiful and perfect thing.",
+    "application": "得州调查显示产出和订单方向不一致。它改变了我们掌握的地区信息，不告诉我们市场原先把什么写进价格。A股处罚规则改变的是约束，不能直接换算成公司利润或个股交易判断。",
+    "dont": "不要事后把一次押中写成事前已有的优势，也不要用两份相似的指数暴露替代真正的分散。",
+    "images": [
+      {
+        "filename": "reading-stock-picking-expectations.png",
+        "alt": "三格图：挑中一张卡片，研究者围桌读材料，汇总报告通向雾中的岔路",
+        "caption": "作者从一次押中走到专业研究现场，最后发现整齐的预测表仍对应多个可能结果。示意图不含行情或收益数据。",
+        "steps": [
+          "左格：一次选中只说明这次结果好，还不能证明判断可以复用。",
+          "中格：同行会同时分析公开材料，熟悉行业不等于有别人不知道的信息。",
+          "右格：预测来自未确定的订单等假设，汇总之后仍要保留不确定性。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "雪球基金：四指数历史估值",
+      "url": "https://danjuanapp.com/djmodule/value-center",
+      "accessedAt": "2026-12-01T05:03:49.620Z",
+      "dataDate": "2026-11-30",
+      "metricDefinition": "静态PE/PB；在最近约十年同源有效样本中本地重算分位；各指数原样使用估值周期返回值"
+    },
+    {
+      "label": "上交所 2026 年休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "accessedAt": "2026-12-01T05:03:39Z",
+      "dataDate": "2026年",
+      "metricDefinition": "A股年度交易日及休市安排"
+    },
+    {
+      "label": "深交所 2026 年休市通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-12-01T05:03:39Z",
+      "dataDate": "2026年",
+      "metricDefinition": "A股年度交易日及休市安排"
+    },
+    {
+      "label": "Nasdaq 2026 年交易日历",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "accessedAt": "2026-12-01T05:03:39Z",
+      "dataDate": "2026年",
+      "metricDefinition": "美股交易日历；11月26日休市，11月27日提前收市"
+    },
+    {
+      "label": "NYSE 2026 年休市及提前收市日历",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessedAt": "2026-12-01T05:03:39Z",
+      "dataDate": "2026年",
+      "metricDefinition": "美股交易日历；11月26日休市，11月27日提前收市"
+    },
+    {
+      "label": "证监会：违规转让证券案件行政处罚实施规则",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7665425/content.shtml",
+      "accessedAt": "2026-12-01T05:06:56.760Z",
+      "dataDate": "2026-10-19发布，2026-12-01施行",
+      "metricDefinition": "违规转让证券的行为认定及行政处罚裁量；不等同于普通买卖规则变化"
+    },
+    {
+      "label": "达拉斯联储：11月得州制造业调查",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611",
+      "accessedAt": "2026-12-01T05:06:56.760Z",
+      "dataDate": "2026-11-30发布，调查期为11月",
+      "metricDefinition": "地区企业调查扩散指数：报告增加占比减报告减少占比，必要时作季节调整；非产量或订单增速"
+    },
+    {
+      "label": "Nasdaq：纳斯达克100指数概览",
+      "url": "https://indexes.nasdaq.com/index/Overview/NDX",
+      "accessedAt": "2026-12-01T05:06:56.760Z",
+      "dataDate": "2026-12-01查阅",
+      "metricDefinition": "纳斯达克上市大型非金融企业，按编制方法入选"
+    },
+    {
+      "label": "S&P Dow Jones Indices：美国指数编制方法",
+      "url": "https://www.spglobal.com/spdji/en/methodology/article/sp-us-indices-methodology/",
+      "accessedAt": "2026-12-01T05:06:56.760Z",
+      "dataDate": "2026-12-01查阅",
+      "metricDefinition": "标普500覆盖美国大盘股；编制规则不排斥纳斯达克上市公司"
+    },
+    {
+      "label": "J.L. Collins：选股经历与指数投资",
+      "url": "https://jlcollinsnh.com/2011/06/02/why-i-cant-pick-winning-stocks-and-you-cant-either/",
+      "accessedAt": "2026-12-01T05:06:56.760Z",
+      "dataDate": "2011-06-02",
+      "metricDefinition": "作者官网文章全文；个人经验不是主动管理比较的统计证据"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}
