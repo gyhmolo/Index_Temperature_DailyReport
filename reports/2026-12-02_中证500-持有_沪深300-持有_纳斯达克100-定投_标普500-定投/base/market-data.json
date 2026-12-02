@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:13:07Z",
+  "title": "每日指数估值与行动提醒",
+  "marketDay": {
+    "aShare": true,
+    "description": "12月2日为A股交易日，四指数均使用12月1日最近已完成交易日的估值。"
+  },
+  "advice": {
+    "book": "《简单致富》第4、7、8章与《指数基金投资指南》第2、3、8章：指数历史不等于固定成份的历史",
+    "principle": "指数定期更换成份，长期表现是各期成份与权重共同形成的结果。指数点位恢复，不等于原来持有的每家企业都恢复。",
+    "do": "把中证指数公布的调入调出名单和生效时点记在估值记录旁。若调整前后估值变动较大，先查成份及权重变化，再判断原有公司盈利是否变化；四个指数按既定规则独立记账。",
+    "dont": "不要用今天的成份股名单倒推过去的指数回报，也不要把调入理解为买入指令，或把美国制造业订单改善直接当成这两个美股指数的盈利增速。",
+    "context": "中证指数的名单说明A股指数样本会更换；美国ISM的订单调查描述制造企业近期的订单变化。两者回答的问题不同，不能把成份变化、调查结果和长期回报归为同一个信号。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-01",
+      "expectedDataDate": "2026-12-01",
+      "fetchedAt": "2026-12-02T05:07:31.444Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-01"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-01",
+          "pe": 27.6731,
+          "pb": 2.0271,
+          "fetchedAt": "2026-12-02T05:07:31.444Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 27.6731,
+      "pePercentile": 0.6094961240310077,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-06",
+      "pb": 2.0271,
+      "pbPercentile": 0.5978682170542635,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-06",
+      "temperature": 0.6036821705426356,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 60.9% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-01",
+      "expectedDataDate": "2026-12-01",
+      "fetchedAt": "2026-12-02T05:07:31.397Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-01"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-01",
+          "pe": 13.6479,
+          "pb": 1.356,
+          "fetchedAt": "2026-12-02T05:07:31.397Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 13.6479,
+      "pePercentile": 0.6947674418604651,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-06",
+      "pb": 1.356,
+      "pbPercentile": 0.2655038759689923,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-06",
+      "temperature": 0.4801356589147287,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 69.5% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-01",
+      "expectedDataDate": "2026-12-01",
+      "fetchedAt": "2026-12-02T05:07:31.912Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-01"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-01",
+          "pe": 25.9738,
+          "pb": 8.0416,
+          "fetchedAt": "2026-12-02T05:07:31.912Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 25.9738,
+      "pePercentile": 0.17412451361867703,
+      "peSampleCount": 514,
+      "peHistoryStartDate": "2016-12-06",
+      "pb": 8.0416,
+      "pbPercentile": 0.5632295719844358,
+      "pbSampleCount": 514,
+      "pbHistoryStartDate": "2016-12-06",
+      "temperature": 0.36867704280155644,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 17.4% 分位，命中“定投”区间。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-01",
+      "expectedDataDate": "2026-12-01",
+      "fetchedAt": "2026-12-02T05:07:31.495Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-01"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-01",
+          "pe": 22.8739,
+          "pb": 5.168,
+          "fetchedAt": "2026-12-02T05:07:31.495Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 22.8739,
+      "pePercentile": 0.250968992248062,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-06",
+      "pb": 5.168,
+      "pbPercentile": 0.8420542635658915,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-06",
+      "temperature": 0.5465116279069768,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 25.1% 分位，命中“定投”区间。"
+    }
+  ],
+  "events": [
+    {
+      "market": "中国｜指数样本",
+      "headline": "中证指数公布沪深300和中证500定期调样名单",
+      "implication": "事实：中证指数11月27日公布部分指数调入与调出名单，涉及沪深300和中证500。推断：调样生效后，跟踪产品可能需要调整持仓，指数估值也可能随成份及权重改变。不能据此判断：名单不提供实际成交量，也不代表入选公司预期收益上升。",
+      "url": "https://oss-ch.csindex.com.cn/notice/20261127153013-%E9%99%84%E4%BB%B6%EF%BC%9A%E9%83%A8%E5%88%86%E6%8C%87%E6%95%B0%E6%A0%B7%E6%9C%AC%E8%B0%83%E6%95%B4%E5%90%8D%E5%8D%95.pdf"
+    },
+    {
+      "market": "美国｜制造业",
+      "headline": "美国制造业调查：新订单改善，生产扩张放缓",
+      "implication": "事实：ISM在美东12月1日公布，11月制造业采购经理指数为55.4，低于10月的55.5；新订单分项从55.5升至56.9，生产分项从59.0降至54.8。推断：更多受访企业报告接单改善，但生产扩张的调查读数放缓。不能据此判断：调查指数不是订单金额或产量增速，也不是上市公司利润预测。",
+      "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf"
+    },
+    {
+      "market": "中国｜企业对外投资",
+      "headline": "对外投资核准、备案及报告配套表格启用新版",
+      "implication": "事实：国家发展改革委发布的对外投资管理办法配套格式文本自12月1日起施行，覆盖核准、备案、报告等手续，旧版配套通知废止。推断：有对外投资项目的主体需按适用流程核对材料。不能据此判断：格式更新不等于项目已获核准，也不等于个人证券投资渠道发生变化。",
+      "url": "https://zfxxgk.ndrc.gov.cn/wap/iteminfo.jsp?id=20679"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-02:3127048684",
+    "sourceType": "blog",
+    "title": "Time Machine and the Future Returns for Stocks",
+    "sourceName": "J.L. Collins Stock Series",
+    "author": "J.L. Collins",
+    "locator": "官网文章，发布于 2017-07-26",
+    "sourceUrl": "https://jlcollinsnh.com/2017/07/26/time-machine-and-the-future-returns-for-stocks/",
+    "sourceLabel": "阅读官网原文",
+    "summary": "Collins 用时间机器做思想实验：若把美国股市多年里的通胀、泡沫破裂和金融危机一次讲给起点处的投资者听，对方容易低估这段时期最终的市场表现。他借这个反差提醒，坏消息不能单独推导长期回报；也明确说并不在预测下一段时期。",
+    "takeaways": [
+      "从起点听到的危机清单，不能代替那段时间的实际市场回报；其中也有恢复和增长的阶段。",
+      "长期结果可以与途中多次大幅下跌并存。只有能够度过回撤、不因现金需求被迫退出，才可能经历完整路径。",
+      "原文讲的是选定的美国历史窗口，并未列清回报计算口径，本文不把原文数字当成未来假设。"
+    ],
+    "fit": [
+      "长期指数投资",
+      "行为纪律",
+      "回报数字的适用范围"
+    ],
+    "concept": {
+      "title": "复合年化回报与回撤",
+      "explanation": "复合年化回报把起点到终点的累计增幅换算成一个每年等速增长的比率。回撤衡量途中从先前高点到随后低点跌了多少。同一终点可以对应不同的回撤，账户若中途有投入或支取，亲历结果也会不同。",
+      "applicability": "对比两段历史先对齐起止点、股息是否再投入、币种及费用税费。美国美元指数的历史回报不等于中国投资者的人民币回报；使用境内跨境产品还需核对跟踪偏离、汇率和实际费税，不能移植美国退休账户的税务结果。",
+      "misconception": "年化不是每年都能拿到的回报，也不是期间不会亏损的证明。同名指数的成份会变，不能用今天的成份名单重建不存在的历史。"
+    },
+    "quote": "don’t require a perfect Golden Age",
+    "application": "中证指数的换样名单说明，历史指数始终不是一篮子静止的股票。美国制造业调查提供月度观察，不提供整段长期收益路径。读长期图表时，同时看原始成份规则、累计回报口径和过程中发生的回撤。",
+    "dont": "不把单个美国历史窗口当普适收益假设，不只看结尾数字推断中途一定守得住，也不按新闻标题临场切换计划。",
+    "images": [
+      {
+        "filename": "reading-path-and-endpoint.png",
+        "alt": "两格山路：左侧雨中只见眼前的弯路，右侧回看能看到整段已走过的路，远山仍有雾",
+        "caption": "同一段路，走在雨里和从远处回看，看到的不同。图是对文中思想实验的比喻，不是市场行情或未来走势。",
+        "steps": [
+          "左格：身在途中，只看得到眼前变化；大幅回撤会检验资金期限和承受力。",
+          "右格：回看时可以读出历史起点、终点和途中变化；终点以外仍是未知，不能用一个年化数替代压力测试。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "雪球基金：四指数历史估值",
+      "url": "https://danjuanapp.com/djmodule/value-center",
+      "accessedAt": "2026-12-02T05:07:31.912Z",
+      "dataDate": "2026-12-01",
+      "metricDefinition": "静态PE/PB；以最近约十年同源有效样本本地重算分位；逐项沿用估值周期结果"
+    },
+    {
+      "label": "上交所 2026 年休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "accessedAt": "2026-12-02T05:07:27Z",
+      "dataDate": "2026年",
+      "metricDefinition": "A股年度休市安排"
+    },
+    {
+      "label": "深交所 2026 年休市通知",
+      "url": "https://investor.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-12-02T05:07:27Z",
+      "dataDate": "2026年",
+      "metricDefinition": "A股年度休市安排"
+    },
+    {
+      "label": "Nasdaq 2026 年交易日历",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "accessedAt": "2026-12-02T05:07:27Z",
+      "dataDate": "2026年",
+      "metricDefinition": "美国股票交易日历；11月26日休市，11月27日提前收市"
+    },
+    {
+      "label": "NYSE 2026 年休市及提前收市日历",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessedAt": "2026-12-02T05:07:27Z",
+      "dataDate": "2026年",
+      "metricDefinition": "美国股票交易日历；11月26日休市，11月27日提前收市"
+    },
+    {
+      "label": "中证指数：部分指数样本调整名单",
+      "url": "https://oss-ch.csindex.com.cn/notice/20261127153013-%E9%99%84%E4%BB%B6%EF%BC%9A%E9%83%A8%E5%88%86%E6%8C%87%E6%95%B0%E6%A0%B7%E6%9C%AC%E8%B0%83%E6%95%B4%E5%90%8D%E5%8D%95.pdf",
+      "accessedAt": "2026-12-02T05:13:07Z",
+      "dataDate": "2026-11-27",
+      "metricDefinition": "调入与调出名单；不是成份权重、成交量或交易建议"
+    },
+    {
+      "label": "中证指数：定期调样公告入口",
+      "url": "https://www.csindex.com.cn/sseportal_en/csiportal/xzzx/down4.jsp",
+      "accessedAt": "2026-12-02T05:13:07Z",
+      "dataDate": "2026-11-27",
+      "metricDefinition": "沪深300等样本定期调整公告的发布记录"
+    },
+    {
+      "label": "ISM：美国11月制造业采购经理调查",
+      "url": "https://www.ismworld.org/globalassets/pub/research-and-surveys/rob/pmi/turk202611pmi.pdf",
+      "accessedAt": "2026-12-02T05:13:07Z",
+      "dataDate": "美东2026-12-01发布，调查期为11月",
+      "metricDefinition": "基于采购与供应管理人员的环比扩散指数，分项非实际数量增长率"
+    },
+    {
+      "label": "国家发展改革委：对外投资配套格式文本",
+      "url": "https://zfxxgk.ndrc.gov.cn/wap/iteminfo.jsp?id=20679",
+      "accessedAt": "2026-12-02T05:13:07Z",
+      "dataDate": "2026-11-20制发，2026-12-01施行",
+      "metricDefinition": "核准、备案、报告等手续配套格式，不是证券市场交易办法"
+    },
+    {
+      "label": "J.L. Collins：Time Machine and the Future Returns for Stocks",
+      "url": "https://jlcollinsnh.com/2017/07/26/time-machine-and-the-future-returns-for-stocks/",
+      "accessedAt": "2026-12-02T05:13:07Z",
+      "dataDate": "2017-07-26",
+      "metricDefinition": "官网文章的完整论证；作者选取历史窗口作思想实验，不是收益预测"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}
