@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:05:55Z",
+  "title": "每日指数估值与行动提醒",
+  "marketDay": {
+    "aShare": true,
+    "description": "12月4日为A股交易日，四指数均采用12月3日最近已完成交易日估值。"
+  },
+  "advice": {
+    "book": "《简单致富》第2、9、14章；《简单致富2》第6、7章：职业现金流不是无风险资产",
+    "principle": "工资支撑积累期的持续投入，但发放并非无条件；企业订单、用工和家庭账单也不是同一条曲线。评估长期资金时，要给职业收入不及预期留出空间。",
+    "do": "把工资、奖金和其他收入按发放条件拆开。定期投入计划做一遍“奖金不发”的复核，看看有没有一笔未来收入已经被当作保证，或被用来支撑必须履行的投入承诺。四个指数的规则信号单独记录。",
+    "dont": "不要把未确认的奖金当可投入资金，也不要根据国内原料报价或美国服务业订单替某个雇主判断用工和薪酬。",
+    "context": "中国的流通报价可能改变所涉企业的采购成本或销售收入；美国服务业订单分项走强、用工分项转弱。前者不能直接推算利润，后者也不能推断个人就业；两项都不改变指数规则，不构成收入已到账的证据。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-03",
+      "expectedDataDate": "2026-12-03",
+      "fetchedAt": "2026-12-04T05:01:48.669Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-03"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-03",
+          "pe": 28.0676,
+          "pb": 2.0563,
+          "fetchedAt": "2026-12-04T05:01:48.669Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 28.0676,
+      "pePercentile": 0.6366279069767442,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 2.0563,
+      "pbPercentile": 0.6288759689922481,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.6327519379844961,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 63.7% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-03",
+      "expectedDataDate": "2026-12-03",
+      "fetchedAt": "2026-12-04T05:01:48.626Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-03"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-03",
+          "pe": 13.5778,
+          "pb": 1.3484,
+          "fetchedAt": "2026-12-04T05:01:48.626Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 13.5778,
+      "pePercentile": 0.6831395348837209,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 1.3484,
+      "pbPercentile": 0.24321705426356588,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.4631782945736434,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 68.3% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-03",
+      "expectedDataDate": "2026-12-03",
+      "fetchedAt": "2026-12-04T05:01:48.713Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-03"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-03",
+          "pe": 25.7836,
+          "pb": 7.9827,
+          "fetchedAt": "2026-12-04T05:01:48.713Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 25.7836,
+      "pePercentile": 0.16439688715953307,
+      "peSampleCount": 514,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 7.9827,
+      "pbPercentile": 0.5476653696498055,
+      "pbSampleCount": 514,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.3560311284046693,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 16.4% 分位，命中“定投”区间。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-03",
+      "expectedDataDate": "2026-12-03",
+      "fetchedAt": "2026-12-04T05:01:48.758Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-03"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-03",
+          "pe": 22.8361,
+          "pb": 5.1638,
+          "fetchedAt": "2026-12-04T05:01:48.758Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 22.8361,
+      "pePercentile": 0.24903100775193798,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-05",
+      "pb": 5.1638,
+      "pbPercentile": 0.8401162790697675,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-05",
+      "temperature": 0.5445736434108528,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 24.9% 分位，命中“定投”区间。"
+    }
+  ],
+  "events": [
+    {
+      "market": "中国｜生产成本",
+      "headline": "11月下旬监测的生产资料报价多数下降",
+      "implication": "事实：国家统计局12月4日公布，11月下旬相较中旬，50种监测产品中7种涨、41种跌、2种持平。推断：若采购合同随报价调整，下游企业的部分投入成本可能减轻；供货企业则可能面对出售价压力。不能据此判断：流通环节的批发和销售报价不是企业实际结算成本，不能据此计算整体利润增速。",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html"
+    },
+    {
+      "market": "美国｜服务业经营与用工",
+      "headline": "服务业新订单分项走强，用工分项转入收缩区间",
+      "implication": "事实：ISM美东12月3日公布，11月服务业采购经理指数由54.5升至55.8，新订单由55.9升至61.9，就业由51.4降至48.9。推断：调查显示接单与用工方向分化，需求改善未在当期表现为用工扩张。不能据此判断：这是基于企业问卷的方向指标，不是实际岗位数量的变动，也不能预判单个雇主的薪酬和招聘。",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-04:3093493446",
+    "sourceType": "blog",
+    "title": "Stocks—Part XX: Early Retirement Withdrawal Strategies and Roth Conversion Ladders from a Mad Fientist",
+    "sourceName": "J.L. Collins Stock Series",
+    "locator": "官网文章，发布于 2013-12-05",
+    "sourceUrl": "https://jlcollinsnh.com/2013/12/05/stocks-part-xx-early-retirement-withdrawal-strategies-and-roth-conversion-ladders-from-a-mad-fientist/",
+    "sourceLabel": "阅读官网原文",
+    "author": "J.L. Collins 导读，Mad Fientist 客座撰文",
+    "summary": "原文比较普通应税账户与享受税收优惠的退休账户，随后用分年转换为 Roth IRA 的美国案例解释提前退休后如何安排支取。关键不只是账户能否节税，而是原收入停止后、退休资金达到可用条件前，生活费由什么来付。",
+    "takeaways": [
+      "税收优惠可能增加积累阶段可投资的金额，但作者案例同时含雇主配缴与历史税制假设，不能把差值全归因于账户。",
+      "在原文的分批账户转换案例中，各批资金分别有时间及税务约束。普通应税账户在等待阶段承担开支；转换额和账户投资收益不能混作同一种取款来源。",
+      "原文也比较了按规则定期支取的替代方法。作者不选它，是因为对其安排而言灵活性较低；这不是适用于所有人的排序。"
+    ],
+    "fit": [
+      "FIRE 过渡期",
+      "职业收入中断",
+      "账户流动性"
+    ],
+    "concept": {
+      "title": "过渡资金",
+      "explanation": "过渡资金是原有收入停止后、下一项收入或账户款项可用前，用于支付这段时间生活费的资金。按每段预计支出减可靠净收入计算需求，并只计入在该段内符合条件、能够到账的资金。",
+      "applicability": "前提是了解每个账户的实际取用条件、到账时间及税后可用额。IRS 将转换或部分转入适用的各批次五年期间，与判断 Roth 合格分配的五年期间分开，并规定分配顺序和例外；文章的历史示例不能代替现行说明。中国个人养老金按本国规定和具体领取条件办理，不能套用美国 Roth 转换规则。",
+      "misconception": "不要把税前账面余额当成到手现金，也不要把等待期结束误读为整户资金及收益均可免税取出。"
+    },
+    "quote": "he’ll need enough in his taxable accounts to sustain himself for those years",
+    "application": "美国服务业调查中接单改善与用工走弱同时出现，提示我们不能把行业景气直接换算成工资。中国原料报价变化也不等于公司会改变薪酬。职业转换现金流应使用已核实的收入与取款条件，不依赖市场数据推断家庭的可用资金。",
+    "dont": "不照搬原文金额、等待起点或税率。不用账户税收优惠抵消近期收入中断的风险。",
+    "images": [
+      {
+        "filename": "reading-retirement-bridge.png",
+        "alt": "三格图依次展示把信封存入有锁木盒、等待期间从另一个开放托盘取用、打开木盒取出其中一个信封",
+        "caption": "三格对应积累、等待、按条件取用。信封仅代表不同用途的资金，不表示金额、账户税率或固定等待年数。",
+        "steps": [
+          "先区分受取用限制的长期账户和可支付生活费的资产。",
+          "等待期间，账单只能由已可用的资金或可靠收入承接。",
+          "到条件满足时，按账户规则核对当批金额、净额与到账时间；剩余资金可能仍受限制。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "雪球基金：四指数历史估值",
+      "url": "https://danjuanapp.com/djmodule/value-center",
+      "accessedAt": "2026-12-04T05:01:48.758Z",
+      "dataDate": "2026-12-03",
+      "metricDefinition": "静态PE/PB；最近约十年同源有效样本本地计算分位，沿用估值周期返回结果"
+    },
+    {
+      "label": "上交所年度休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "accessedAt": "2026-12-04T05:01:47Z",
+      "dataDate": "2026年",
+      "metricDefinition": "A股年度休市安排"
+    },
+    {
+      "label": "深交所年度休市通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-12-04T05:01:47Z",
+      "dataDate": "2026年",
+      "metricDefinition": "A股年度休市安排"
+    },
+    {
+      "label": "Nasdaq 交易日历",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "accessedAt": "2026-12-04T05:01:47Z",
+      "dataDate": "2026年",
+      "metricDefinition": "美国常规交易及假日日历，11月26日休市、27日提前收市"
+    },
+    {
+      "label": "NYSE 交易日历",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessedAt": "2026-12-04T05:01:47Z",
+      "dataDate": "2026年",
+      "metricDefinition": "美国常规交易及假日日历，11月26日休市、27日提前收市"
+    },
+    {
+      "label": "国家统计局：11月下旬流通领域生产资料价格",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+      "accessedAt": "2026-12-04T05:05:55Z",
+      "dataDate": "2026-12-04 09:30发布，监测期为11月下旬",
+      "metricDefinition": "9类50种产品的批发及销售报价与中旬比较，非企业出厂价或结算价"
+    },
+    {
+      "label": "ISM：11月美国服务业采购经理调查",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/",
+      "accessedAt": "2026-12-04T05:05:55Z",
+      "dataDate": "美东2026-12-03发布，调查期11月",
+      "metricDefinition": "采购经理问卷所得扩散指数，非实际订单金额或岗位增减"
+    },
+    {
+      "label": "J.L. Collins 官网：Stock Series Part XX",
+      "url": "https://jlcollinsnh.com/2013/12/05/stocks-part-xx-early-retirement-withdrawal-strategies-and-roth-conversion-ladders-from-a-mad-fientist/",
+      "accessedAt": "2026-12-04T05:05:55Z",
+      "dataDate": "2013-12-05",
+      "metricDefinition": "访客文章完整论证；美国历史制度案例，不提供税务建议"
+    },
+    {
+      "label": "IRS Publication 590-B",
+      "url": "https://www.irs.gov/publications/p590b",
+      "accessedAt": "2026-12-04T05:05:55Z",
+      "dataDate": "2025税年版，2026-12-04查阅",
+      "metricDefinition": "Roth IRA 提款顺序、合格分配及部分早期分配的额外税规则"
+    },
+    {
+      "label": "国家税务总局法规库：关于领取个人养老金有关问题的通知",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5242402/content.html",
+      "accessedAt": "2026-12-04T05:05:55Z",
+      "dataDate": "2025-09-01起实施",
+      "metricDefinition": "中国个人养老金领取条件与手续，非美国账户转换制度"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}
