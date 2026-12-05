@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:08:50Z",
+  "title": "休市日新闻与精读",
+  "marketDay": {
+    "aShare": false,
+    "description": "2026年12月5日为星期六，沪深交易所周末休市。本期收录此前一版截稿后发布的两条重要新闻和好文精读。"
+  },
+  "advice": {
+    "book": "非交易日结构兼容字段，不渲染。",
+    "principle": "非交易日结构兼容字段，不渲染。",
+    "do": "非交易日结构兼容字段，不渲染。",
+    "dont": "非交易日结构兼容字段，不渲染。",
+    "context": "非交易日结构兼容字段，不渲染。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    }
+  ],
+  "events": [
+    {
+      "market": "美国｜就业",
+      "headline": "11月非农岗位基本持平，失业率为4.0%",
+      "implication": "事实：美国劳工统计局于北京时间12月4日21:30公布，经季节调整，11月非农受薪岗位比上月少6,000个，官方判断为基本持平；失业率为4.0%，变化不大。9月和10月新增非农岗位合计比原估计下修7.8万。推断：岗位增量减弱，可能压低劳动收入增长对消费的支撑。不能据此判断：职位数与失业率来自不同调查，单月数据不能确定经济是否衰退，也不能锁定美联储的利率决定。",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    },
+    {
+      "market": "中国｜证券监管",
+      "headline": "证监会就内幕交易行政处罚实施规则征求意见",
+      "implication": "事实：证监会12月4日发布征求意见稿，拟细化内幕信息与交易主体的认定、违法所得的计算和量罚标准；例如，被动获取信息后实施交易的认定涉及是否明知该信息属于内幕信息。推断：若文本落地，案件认定和处罚尺度有望更明确。不能据此判断：征求意见不等于规则已经生效，也不代表现有案件的处罚结果。",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-05:3110271065",
+    "sourceType": "blog",
+    "title": "Stocks — Part XXVI: Pulling the 4%",
+    "sourceName": "J.L. Collins Stock Series",
+    "author": "J.L. Collins",
+    "locator": "J.L. Collins 原文，2014-08-25 发布",
+    "sourceUrl": "https://jlcollinsnh.com/2014/08/25/stocks-part-xxvi-pulling-the-4/",
+    "sourceLabel": "阅读官网原文",
+    "summary": "柯林斯把退休支取拆成三件事：还剩多少非投资收入、支出缺口由哪些账户承担，以及市场和支出变化后取款额如何调整。文章讨论的 4% 是历史研究中的支取参考，不是组合利息，也不是长期保证。作者用家庭案例说明，取款来自一个账户，衡量负担却要看整个组合。",
+    "takeaways": [
+      "退休后若仍有工作等非投资收入，作者先用这部分收入支付开支，再由投资组合补足缺口。投资回报包含股息、利息和资产价格变化，现金来源不必等同于某一项分配。",
+      "账单可以由单个账户支付，但作者计算支取负担时把各账户合并看。选哪个账户取款，则受可取余额、税费和制度限制影响。",
+      "作者按支出类别记账，并在定期检查或市场变化后复核取款额。文章将支取比例作为起点；能否调整取决于家庭还有多少可推迟或缩减的支出。"
+    ],
+    "fit": [
+      "FIRE：从累积资产转向支付账单",
+      "家庭财务：把收入、支出与可用账户分开",
+      "风险控制：识别固定取款假设"
+    ],
+    "concept": {
+      "title": "弹性支取",
+      "explanation": "退休支取的起点是资金缺口：当期支出减去可用于支出的非投资收入。缺口由组合承担，实际取款额可随收入、支出和组合状态改变。若退休初期先亏损，又需要卖出资产支付同额账单，被卖掉的份额无法参与日后反弹，这就是收益顺序风险在提款期的表现。",
+      "applicability": "弹性有赖于支出可以调整、到期账单有合法且可取的现金来源。美国传统 IRA 的最低领取要求与 Roth IRA 原持有人不同，旧文的年龄和税率示例不代表现行规则。中国个人养老金有自己的领取条件和计税办法，不等同于传统 IRA 或 Roth IRA；美国历史资产回报也不能直接移用于中国市场。",
+      "misconception": "该比例不是收益率或每年按某个账户余额机械取同一比例的指令。历史样本的结论受到市场、资产配置、通胀处理与支取期限的限制；合并计算不等于各账户都可自由取款。"
+    },
+    "quote": "As the winds change, so will my withdrawals.",
+    "application": "美国就业报告展示的是全国层面的岗位与劳动市场变化，原文关注的是家庭账单的资金来源。工作收入能影响需要从组合里取多少；全国就业数据不能决定单个家庭能取得多少收入。",
+    "dont": "把历史支取比例解读为收益保证，或把旧文中的美国账户取款次序视为通用规则，都超出了原文案例的适用范围。",
+    "images": [
+      {
+        "filename": "reading-flexible-withdrawals.png",
+        "alt": "三格插图：收入补账单、多个账户支持组合支取、保留必需开支并调整可变部分",
+        "caption": "三格对应收入缺口、组合支取与支出弹性。纸片和容器只作示意，不对应金额、比例或固定账户顺序。",
+        "steps": [
+          "左格：信封代表当期仍能取得的非投资收入；住房和食品代表支出，托盘空处代表未覆盖的缺口。",
+          "中格：几个容器代表分散在不同账户的资产。组合可补缺口，但取款需满足各账户条件。",
+          "右格：账本和移开的纸片代表重新估算可变支出，图中的住房与食品仍在托盘里，表示必需支出。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "上交所：2026年休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "dataDate": "2025-12-22 发布，适用 2026 年",
+      "metricDefinition": "年度节假日休市安排",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "深交所：2026年部分节假日休市通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "dataDate": "2025-12-22 发布，适用 2026 年",
+      "metricDefinition": "年度节假日及相关周末休市安排",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "上交所：交易规则（2026年修订）",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml",
+      "dataDate": "2026-07-06 生效",
+      "metricDefinition": "第 2.4.1 条：周一至周五为交易日",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "深交所：交易规则（2026年修订）",
+      "url": "https://docs.static.szse.cn/www/lawrules/rule/trade/current/W020260424690713155663.pdf#page=6",
+      "dataDate": "2026年修订",
+      "metricDefinition": "第 2.3.1 条：周一至周五为交易日",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "美国劳工统计局：2026年11月就业形势",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "dataDate": "2026年11月；美国东部时间 2026-12-04 08:30 发布",
+      "metricDefinition": "经季节调整；非农岗位来自机构调查，失业率来自住户调查；9月及10月岗位数据为本次修订",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "中国证监会：内幕交易案件行政处罚实施规则征求意见",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "dataDate": "2026-12-04",
+      "metricDefinition": "征求意见稿及起草说明，非生效规范",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "J.L. Collins：Stocks — Part XXVI: Pulling the 4%",
+      "url": "https://jlcollinsnh.com/2014/08/25/stocks-part-xxvi-pulling-the-4/",
+      "dataDate": "2014-08-25 原文发布",
+      "metricDefinition": "完整文章；家庭案例与历史研究的阐释，不是收益承诺",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "美国国税局：Publication 590-B",
+      "url": "https://www.irs.gov/publications/p590b",
+      "dataDate": "2025税年版",
+      "metricDefinition": "传统 IRA 与 Roth IRA 的支取和税务差异，见表 I-2 与相关章节",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "财政部、税务总局：个人养老金个税优惠公告",
+      "url": "https://app.www.gov.cn/govdata/gov/202412/13/522679/articleNew.html",
+      "dataDate": "2024-12-15 起全国实施",
+      "metricDefinition": "缴费、投资与领取环节税收口径",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    },
+    {
+      "label": "人社部等五部门：领取个人养老金有关问题的通知",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5242402/content.html",
+      "dataDate": "2025年发布",
+      "metricDefinition": "个人养老金领取条件和申请程序",
+      "accessedAt": "2026-12-05T05:07:41Z"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}
