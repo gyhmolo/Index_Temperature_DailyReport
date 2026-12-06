@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sourceReport": "daily/2026-12-06_中证500-休市_沪深300-休市_纳斯达克100-休市_标普500-休市/base",
+  "repository": "gyhmolo/Index_Temperature_DailyReport",
+  "branch": "main",
+  "publishedAt": "2026-12-06T05:01:48.398Z",
+  "localPathsRemoved": true,
+  "files": [
+    {
+      "path": "assets/feature-reading.css",
+      "sha256": "3bc2bcb4382728c8619f793422aa87c54c9c1cd066767ad8f786026dec2fb342",
+      "bytes": 2513
+    },
+    {
+      "path": "assets/reading-cash-flow-stages.png",
+      "sha256": "87ae6dcede9f25a781bea813acce2ab2077df4ccf7adbbc5d9414ecc2ee06bc7",
+      "bytes": 3106012
+    },
+    {
+      "path": "assets/report.css",
+      "sha256": "e8ab493b6e8c27622dd300ca8b51eb9749f03a1df49645621078f2be0f7c8adc",
+      "bytes": 5551
+    },
+    {
+      "path": "index.html",
+      "sha256": "b73e92f2124ce76ffbe84f9794684bd45849bfea16a80b6d0467679c06bd8c5e",
+      "bytes": 6825
+    },
+    {
+      "path": "market-data.json",
+      "sha256": "93c1776767933e8877a84802e02282596a6db5135e585d228f308c93184d2427",
+      "bytes": 11180
+    },
+    {
+      "path": "sources.md",
+      "sha256": "ca00576863881d5e7c7fbd8abd9ac01eb43b43d98d7ba476b45ff5742d679942",
+      "bytes": 3251
+    },
+    {
+      "path": "summary.md",
+      "sha256": "8d4899734ad754b6776d44e5a4b568598cc29359840d91a5470c7eb2fe67883c",
+      "bytes": 1957
+    }
+  ]
+}

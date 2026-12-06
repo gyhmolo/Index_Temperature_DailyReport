@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T04:59:45Z",
+  "title": "休市日新闻与精读",
+  "marketDay": {
+    "aShare": false,
+    "description": "2026年12月6日为星期日，沪深交易所周末休市。本期收录周末核验的两则重要新闻与好文精读，新闻注明实际发布日期。"
+  },
+  "advice": {
+    "book": "非交易日结构兼容字段，不渲染。",
+    "principle": "非交易日结构兼容字段，不渲染。",
+    "do": "非交易日结构兼容字段，不渲染。",
+    "dont": "非交易日结构兼容字段，不渲染。",
+    "context": "非交易日结构兼容字段，不渲染。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "closed",
+      "action": "休市",
+      "expectedDataDate": null,
+      "dataDate": null,
+      "pe": null,
+      "pb": null,
+      "pePercentile": null,
+      "pbPercentile": null,
+      "temperature": null
+    }
+  ],
+  "events": [
+    {
+      "market": "全球｜经济增长与融资成本",
+      "headline": "OECD上调全球经济增长预测，仍提示增长下行风险",
+      "implication": "事实：经合组织（OECD）12月4日预计2026年全球经济增长3.2%、2027年增长3.3%，较6月版分别上调0.4和0.2个百分点。报告将人工智能投资列为增长支撑，同时指出能源价格上涨推高通胀、长期利率抬升增加借贷成本。推断：总量预测上修，与能源密集型企业和高负债企业仍面临成本压力，可以同时成立。不能据此判断：预测不是实际结果，不能据此断言个别行业的利润增长或央行下一步利率决定。",
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+    },
+    {
+      "market": "中国｜汽车产品准入",
+      "headline": "工信部发布汽车创新技术附条件准入试行办法",
+      "implication": "事实：工信部12月4日公布办法，2027年1月1日施行。适用的汽车新技术、新工艺、新材料通过技术评估和审查后，可获附条件准入，即在指定条件下进入市场；企业仍承担告知、跟踪监测和售后保障义务。推断：部分创新产品有了明确的申报路径，验证和监测仍会占用成本和时间。不能据此判断：办法不等于某一车型已获批准，也不保证上市时间、销量或利润。",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-06:3059938208",
+    "sourceType": "book",
+    "title": "积累财富和保住财富的配置建议",
+    "sourceName": "《简单致富》",
+    "author": "J.L. 柯林斯",
+    "locator": "第13章「积累财富和保住财富的投资组合配置建议」",
+    "sourceUrl": "#local-source-not-published",
+    "sourceLabel": "打开本地原书",
+    "summary": "柯林斯用毕业不久的女儿和半退休的夫妻作对照：前者靠工资为组合添钱，后者开始考虑如何用已有财富支付生活费。现金从流入变为流出后，组合除了追求长期增长，还要承担近期支出与回撤可能重叠的压力。作者的美国家庭配方是案例，不是通用比例。",
+    "takeaways": [
+      "积累期案例依靠工资持续形成可投入盈余。作者用美国全市场指数说明，一个基金可以持有许多企业，降低单一公司暴露，但整个股票市场仍会一起下跌。",
+      "半退休案例在股票之外加入债券和现金，目标是减轻波动、安排支出；作者也描述了再平衡，即把因涨跌而偏离的资产组合拉回预定结构。",
+      "两个案例的区别不只是年龄。工资能否持续、还有多久需要用钱、组合下跌时是否必须提款，都会影响同一波动对家庭的后果。"
+    ],
+    "fit": [
+      "FIRE：区分积累期和支取期",
+      "家庭财务：比较收入流入与账单流出",
+      "风险控制：理解持有期限和可支取性"
+    ],
+    "concept": {
+      "title": "现金流阶段与资产配置",
+      "explanation": "资产配置指组合中股票、债券、现金等各类资产的分工。钱净流入时，市场下跌未必伴随从组合提款；钱净流出时，同一跌幅可能与账单同时到来，组合被迫处置更多份额，剩余资产能参与未来波动的基数随之变小。",
+      "applicability": "这个区别取决于从组合支取的时间和金额、其他收入是否持续、近期账单和资产能否按时变现，而不由年龄决定。美国全市场股票和债券历史不能直接外推到中国；美国雇主退休计划与中国个人养老金的产品范围、领取及税务制度各自独立。",
+      "misconception": "宽基股票的分散主要降低单一公司风险，不防止整个市场下跌。债券价格同样会受利率、信用和期限影响，现金也有通胀风险，三类资产的分工不是保本保证。"
+    },
+    "quote": "比起赚得多，你更想晚上睡得安稳。",
+    "application": "OECD 展望同时讨论增长支撑和借贷成本。书中比较的是另一个层级：经济总量预测上调，并不改变某个家庭何时用钱，也不证明账单到期时资产能够无损变现。",
+    "dont": "把作者家庭的历史配方当成固定模板，或把青年等同于高风险承受力、退休等同于完全不需要增长，都不符合这两个案例的前提。",
+    "images": [
+      {
+        "filename": "reading-cash-flow-stages.png",
+        "alt": "两格纸艺插图：工资信封的钱流入篮子；另一格资产篮子的钱流向住房和食品账单",
+        "caption": "同一个篮子代表组合。两格对照从向组合加钱，到组合支付生活费；纸片和备用托盘只示意现金流，不对应任何金额、比例或收益。",
+        "steps": [
+          "左格：工资信封指向篮子，表示外部收入减除开支后的盈余进入组合。",
+          "右格：篮子指向住房和食品，表示组合可能要供给近期账单。托盘表示可及时动用的资金，与其他资产是不同用途。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "上交所：2026年休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "dataDate": "2025-12-22 发布，适用 2026 年",
+      "metricDefinition": "年度节假日休市安排",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "深交所：2026年部分节假日休市通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "dataDate": "2025-12-22 发布，适用 2026 年",
+      "metricDefinition": "年度节假日及相关周末休市安排",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "上交所：交易规则（2026年修订）",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml",
+      "dataDate": "2026-07-06 生效",
+      "metricDefinition": "第 2.4.1 条，周一至周五为交易日",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "深交所：交易规则（2026年修订）",
+      "url": "https://docs.static.szse.cn/www/lawrules/rule/trade/current/W020260424690713155663.pdf#page=6",
+      "dataDate": "2026年修订",
+      "metricDefinition": "第 2.3.1 条，周一至周五为交易日",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "OECD：2026年12月经济展望新闻稿",
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+      "dataDate": "2026-12-04 发布；预测期 2026—2028年",
+      "metricDefinition": "实际GDP增长预测；上调幅度相对2026年6月版，不是已实现增长",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "工信部：道路机动车辆创新技术准入试行办法",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+      "dataDate": "2026-12-04 发布，2027-01-01 施行",
+      "metricDefinition": "道路机动车辆生产企业及产品应用新技术、新工艺、新材料的准入制度",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "工信部：准入试行办法官方解读",
+      "url": "https://wap.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_fd42de94cf164453bcff91808f9aede6.html",
+      "dataDate": "2026-12-04",
+      "metricDefinition": "技术评估、附条件准入及企业持续义务",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "《简单致富》：积累财富和保住财富",
+      "url": "#local-source-not-published",
+      "dataDate": "第13章，完整章节",
+      "metricDefinition": "本地中文版；家庭案例和美国历史经验，不是当前市场收益或建议比例",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "美国证监会 Investor.gov：资产配置与分散",
+      "url": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+      "dataDate": "投资者教育材料",
+      "metricDefinition": "资金期限、风险承受力、分散和再平衡",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "美国国税局：雇主退休计划",
+      "url": "https://www.irs.gov/retirement-plans/401k-plans",
+      "dataDate": "机构说明页",
+      "metricDefinition": "美国雇主退休计划工资缴款和税务说明",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    },
+    {
+      "label": "人社部等五部门：全面实施个人养老金制度的通知",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7524086/content.shtml",
+      "dataDate": "2024-12-12 发布；2024-12-15 起全面实施",
+      "metricDefinition": "中国个人养老金账户、产品范围和领取条件",
+      "accessedAt": "2026-12-06T04:59:45Z"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}
