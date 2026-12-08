@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:03:07Z",
+  "title": "每日指数估值与行动提醒",
+  "marketDay": {
+    "aShare": true,
+    "description": "A股交易日。按上交所、深交所及美国交易所官方日历，四项估值均截至各自市场2026年12月7日已完成的常规交易时段；不取盘中数据。"
+  },
+  "advice": {
+    "book": "《简单致富》第12–13章；J.L. Collins Stock Series Part XII",
+    "principle": "约定到期付款的单只债券与滚动持有一批债券的基金，是两种现金流安排。基金可以分散个别借款人不还钱的风险，但通常不承诺在我们用钱的日期返还原投入。",
+    "do": "把四个指数的估值信号单列。对已用于准备一笔确定开支的债券资产，核对合同是约定到期兑付，还是按赎回时的份额价值取钱；若靠赎回，记下净值下跌时这笔开支是否仍有覆盖。",
+    "dont": "不要因为基金持有不少债券，就把它的账面金额当作某日确定可用的现金；不要把议息会议排期当作拉长久期的依据。",
+    "context": "事实：外汇局公布的美元计值储备会随折算汇率与资产价格变化；美联储公布的议息日程不含本次决定。推断：报表上的金额、政策消息和资产在付款日能变成多少现金，是三个不同问题。今日指数信号沿用原规则，不由这些新闻改写。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-07",
+      "expectedDataDate": "2026-12-07",
+      "fetchedAt": "2026-12-08T05:00:29.860Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-07"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-07",
+          "pe": 27.1713,
+          "pb": 1.9889,
+          "fetchedAt": "2026-12-08T05:00:29.860Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 27.1713,
+      "pePercentile": 0.5951456310679611,
+      "peSampleCount": 515,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 1.9889,
+      "pbPercentile": 0.5699029126213592,
+      "pbSampleCount": 515,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.5825242718446602,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 59.5% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-07",
+      "expectedDataDate": "2026-12-07",
+      "fetchedAt": "2026-12-08T05:00:29.946Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-07"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-07",
+          "pe": 13.4788,
+          "pb": 1.3387,
+          "fetchedAt": "2026-12-08T05:00:29.946Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 13.4788,
+      "pePercentile": 0.6533980582524271,
+      "peSampleCount": 515,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 1.3387,
+      "pbPercentile": 0.2087378640776699,
+      "pbSampleCount": 515,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.43106796116504853,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 65.3% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-07",
+      "expectedDataDate": "2026-12-07",
+      "fetchedAt": "2026-12-08T05:00:29.901Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-07"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-07",
+          "pe": 24.7821,
+          "pb": 7.6727,
+          "fetchedAt": "2026-12-08T05:00:29.901Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 24.7821,
+      "pePercentile": 0.11598440545808966,
+      "peSampleCount": 513,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 7.6727,
+      "pbPercentile": 0.48830409356725146,
+      "pbSampleCount": 513,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.30214424951267055,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 11.6% 分位，命中“定投”区间。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-07",
+      "expectedDataDate": "2026-12-07",
+      "fetchedAt": "2026-12-08T05:00:29.989Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-07"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-07",
+          "pe": 22.2656,
+          "pb": 5.0381,
+          "fetchedAt": "2026-12-08T05:00:29.989Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 22.2656,
+      "pePercentile": 0.21844660194174756,
+      "peSampleCount": 515,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 5.0381,
+      "pbPercentile": 0.8087378640776699,
+      "pbSampleCount": 515,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.5135922330097087,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 21.8% 分位，命中“定投”区间。"
+    }
+  ],
+  "events": [
+    {
+      "market": "中国",
+      "headline": "外汇局公布：11月末外汇储备33841亿美元，较上月末下降0.62%",
+      "implication": "事实：国家外汇管理局12月7日公布，11月末外汇储备较上月末减少210亿美元。外汇局将变化归因于汇率折算和资产价格变化等因素。推断：外储按美元计价，持有的其他货币及资产价格变化就会改变账面规模；这个降幅不能直接换算成资金净流出，也不能判断A股盈利。",
+      "url": "https://www.safe.gov.cn/safe/2026/1207/28214.html"
+    },
+    {
+      "market": "美国",
+      "headline": "美国10月消费信贷增长放慢，循环信贷余额下降",
+      "implication": "事实：美联储于北京时间12月8日公布，10月消费信贷余额按季节调整后的环比折年率增长1.4%，低于9月修订值6.0%；循环信贷（如可在额度内反复借还的信用卡欠款）下降2.6%，非循环信贷（如车贷、学贷）增长2.8%。推断：余额变化可能来自借款、还款和贷款供给的变化，不能把它当作当月消费增速，也不能据此判断企业收入。",
+      "url": "https://www.federalreserve.gov/releases/g19/current/"
+    },
+    {
+      "market": "美国",
+      "headline": "美联储12月议息会按日历在美东时间8日至9日召开",
+      "implication": "事实：美联储日历列出12月8日至9日议息会议，新闻发布会排在美东时间9日。截稿时尚无本次决议。推断：利率预期会影响贴现率，即把未来现金流换算成今天价值时用的利率；会议排期不等于利率已经变化，也不能判断债券基金净值或股市方向。",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-08:3294824874",
+    "sourceType": "blog",
+    "title": "Stocks — Part XII: Bonds",
+    "sourceName": "J.L. Collins Stock Series",
+    "author": "J.L. Collins",
+    "locator": "J.L. Collins 官网 Stock Series 第十二篇（2012-10-01）；正文 Info Stage I–XI（含作者后续持仓注记）",
+    "sourceUrl": "https://jlcollinsnh.com/2012/10/01/stocks-part-xii-bonds-and-a-bit-on-reits/",
+    "sourceLabel": "阅读官网原文",
+    "summary": "柯林斯把股票视为所有权，把债券视为对借款人的债权。债券在组合中可以提供利息，也可能缓和某些环境下的波动，但要把按约收款、市场价格和到手购买力分开看。债券基金分散了部分个券风险，并没有分散掉共同的利率风险。",
+    "takeaways": [
+      "先看债券在组合里做什么。物价下降时，同一笔按约收回的钱能买到更多东西；物价上涨时则相反。作者把名义债券用作应对通缩的工具，不等于每种经济环境下债券都能托住股票。",
+      "再分开债券的付款约定与转手价格。市场上同类债券的收益率上升，旧的固定利率债券通常要降价才有买家；未违约且按合同持有到期，偿还的是票面本金，不保证等于买入价。评级变化、提前赎回、成交困难也会影响结果。",
+      "最后再看基金。作者记录过按利率看法调整债券基金、后来回归宽基的个人经历。那不证明择时有优势；持券多可降低个别违约冲击，基金净值仍会受共同利率变化、信用状况与费用影响。"
+    ],
+    "fit": [
+      "FIRE · 识别准备开支的资产能否按时变成现金",
+      "资产配置 · 区分信用分散与共同利率风险",
+      "风险控制 · 看懂债券基金净值为什么会跌"
+    ],
+    "concept": {
+      "title": "久期：市场收益率一动，债券价格有多敏感",
+      "explanation": "这里说的是衡量价格敏感度的修正久期。其它条件近似不变时，价格的百分比变动约等于负的修正久期乘以收益率变动。直观地说，收款越靠后，同样幅度的市场收益率上升，今天给这些现金流估的价往往降得越多。",
+      "applicability": "这个近似适用于收益率小幅、各期限大致同向变动的情形。比较债券基金时，先查披露的久期是否同口径，再看信用利差（市场为较高违约风险要求的额外收益）、汇率和提前赎回条款；大幅利率变化与不同期限走势分化时，不能直接照算。",
+      "misconception": "到期期限是最后一笔还本的时间，不是久期。基金的平均久期不是任何账户的回款日；政策利率变动，也不等于各期限市场收益率同幅变化。美国合格市政债的利息税务待遇和中国地方政府债各有法规，不应从直接持债的利息待遇推到所有基金份额、买卖收益或跨境账户。"
+    },
+    "quote": "When interest rates rise, bond prices fall. When interest rates fall, bond prices rise.",
+    "application": "本次美联储会议仍在日历上，结果未公布。与其拿一个政策利率猜所有债券的净值，不如用同一利率变动假设，理解债券资产对利率的敏感度如何影响资金使用时点。",
+    "dont": "不要把作者当年的持仓调整当成今日交易信号，也不要把债券基金的分散等同于保本。",
+    "images": [
+      {
+        "filename": "reading-bond-duration.png",
+        "alt": "同角度倾斜的长短两根杠杆，用来说明久期不同的债券价格对同一利率变化有不同敏感度",
+        "caption": "同样的倾斜让长杆端点位移更大。图为利率敏感度示意，不代表价格走势或真实测算。",
+        "steps": [
+          "把利率变化看成两根杆共同受到的同等幅度转动。",
+          "长短对应久期大小；在同一小幅收益率冲击下，较长久期的价格变化幅度通常更大。",
+          "再单独核对信用、汇率、可赎回条款等因素；要拿来支付账单，还要查可变现时间与金额。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "雪球基金指数估值中心",
+      "url": "https://danjuanapp.com/djmodule/value-center",
+      "accessedAt": "2026-12-08T05:00:29.860Z",
+      "dataDate": "2026-12-07",
+      "metricDefinition": "四指数静态 PE/PB，分位按项目近10年同口径历史样本重算；逐指数时点见审计与市场数据。"
+    },
+    {
+      "label": "上交所年度休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "accessedAt": "2026-12-08T05:00:17Z",
+      "dataDate": "2026-12-07／2026-12-08",
+      "metricDefinition": "年度现货交易日和节假日休市安排"
+    },
+    {
+      "label": "深交所年度休市通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-12-08T05:00:17Z",
+      "dataDate": "2026-12-07／2026-12-08",
+      "metricDefinition": "年度现货交易日和节假日休市安排"
+    },
+    {
+      "label": "Nasdaq 交易日历",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "accessedAt": "2026-12-08T05:00:17Z",
+      "dataDate": "2026-12-07／2026-12-08",
+      "metricDefinition": "美国常规交易时段、休市与半日交易安排"
+    },
+    {
+      "label": "NYSE 交易日历",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessedAt": "2026-12-08T05:00:17Z",
+      "dataDate": "2026-12-07／2026-12-08",
+      "metricDefinition": "美国常规交易时段、休市与半日交易安排"
+    },
+    {
+      "label": "国家外汇管理局：11月末外汇储备",
+      "url": "https://www.safe.gov.cn/safe/2026/1207/28214.html",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "2026-11-30",
+      "metricDefinition": "官方外汇储备美元折算余额，较10月末的环比变化；12月7日发布。"
+    },
+    {
+      "label": "美联储：G.19 消费信贷",
+      "url": "https://www.federalreserve.gov/releases/g19/current/",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "2026-10",
+      "metricDefinition": "12月7日美东时间发布；消费信贷余额季调环比折年率，10月初值，不含不动产抵押贷款。"
+    },
+    {
+      "label": "美联储：12月会议日历",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "2026-12-08 至 2026-12-09（美东）",
+      "metricDefinition": "官方会议与发布会排期，不是决议。"
+    },
+    {
+      "label": "J.L. Collins：Stocks — Part XII: Bonds",
+      "url": "https://jlcollinsnh.com/2012/10/01/stocks-part-xii-bonds-and-a-bit-on-reits/",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "2012-10-01",
+      "metricDefinition": "官网完整文章与作者后续持仓注记；历史例子不作当期行情。"
+    },
+    {
+      "label": "FINRA：Duration",
+      "url": "https://syndication.finra.org/content/duration-what-interest-rate-hike-could-do-your-bond-portfolio",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "访问日核对",
+      "metricDefinition": "投资者教育：债券价格对收益率变化的近似敏感度。"
+    },
+    {
+      "label": "美国证交会 Investor.gov：债券基金",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/bond-funds-and-income-funds",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "访问日核对",
+      "metricDefinition": "共同基金口径：利率、信用、提前偿还风险与部分市政债基金的税务边界。"
+    },
+    {
+      "label": "中国证监会深圳监管局：债券投资者问答",
+      "url": "https://www.csrc.gov.cn/shenzhen/c104305/c1584022/content.shtml",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "访问日核对",
+      "metricDefinition": "投资者教育：单债与债券基金的到期和风险差异，不引用旧产品分类。"
+    },
+    {
+      "label": "IRS：Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "2025 税年版",
+      "metricDefinition": "部分美国地方政府债务的利息税务处理，不等同于买卖收益免税。"
+    },
+    {
+      "label": "财政部、税务总局：地方政府债券利息所得税通知",
+      "url": "https://szs.mof.gov.cn/zhengcefabu/201304/t20130426_845375.htm",
+      "accessedAt": "2026-12-08T05:03:07Z",
+      "dataDate": "财税〔2013〕5号",
+      "metricDefinition": "适用条款限定的中国地方政府债券利息所得税政策，不据此推断基金分配或跨境账户待遇。"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}

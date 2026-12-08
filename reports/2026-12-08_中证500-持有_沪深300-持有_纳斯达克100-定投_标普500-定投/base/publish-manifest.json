@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sourceReport": "daily/2026-12-08_中证500-持有_沪深300-持有_纳斯达克100-定投_标普500-定投/base",
+  "repository": "gyhmolo/Index_Temperature_DailyReport",
+  "branch": "main",
+  "publishedAt": "2026-12-08T05:06:13.452Z",
+  "localPathsRemoved": true,
+  "files": [
+    {
+      "path": "assets/feature-reading.css",
+      "sha256": "3bc2bcb4382728c8619f793422aa87c54c9c1cd066767ad8f786026dec2fb342",
+      "bytes": 2513
+    },
+    {
+      "path": "assets/reading-bond-duration.png",
+      "sha256": "53bf7117afcac24eb213293e7918c93387a0e7bb6d3f92586d8c360ef98494ab",
+      "bytes": 2577421
+    },
+    {
+      "path": "assets/report.css",
+      "sha256": "e8ab493b6e8c27622dd300ca8b51eb9749f03a1df49645621078f2be0f7c8adc",
+      "bytes": 5551
+    },
+    {
+      "path": "index.html",
+      "sha256": "b1dbac412a437ab803092549c6885e78282df9ccc7c48767fdba8b2d1f888aee",
+      "bytes": 12412
+    },
+    {
+      "path": "market-data.json",
+      "sha256": "970cd659fe8b8e0175adf78ecd8c3eeb8f3d7beb1c841bcca94ffbe0899d972b",
+      "bytes": 17330
+    },
+    {
+      "path": "sources.md",
+      "sha256": "3591f6e1a595a053a71ef19742c1da5eefd939b4e8d332c4f324745d3297020a",
+      "bytes": 5015
+    },
+    {
+      "path": "summary.md",
+      "sha256": "f053f210e9c410ca8ca8a2c4eb840bf929ce4081c0b38a35ffeccb8383250c24",
+      "bytes": 2094
+    }
+  ]
+}
