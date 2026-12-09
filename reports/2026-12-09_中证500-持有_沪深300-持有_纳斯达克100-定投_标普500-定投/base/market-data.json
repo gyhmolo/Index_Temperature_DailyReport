@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:05:52Z",
+  "title": "每日指数估值与行动提醒",
+  "marketDay": {
+    "aShare": true,
+    "description": "A股交易日。四个指数均使用各自市场2026年12月8日已完成交易时段的估值，不使用当日盘中价格。"
+  },
+  "advice": {
+    "book": "《简单致富》第10、14章；《简单致富2》第7章",
+    "principle": "财富阶段看资金是否还在积累，还是已经开始负担生活开支。即使年龄没变，从收入补充本金转为靠资产支付账单，能承担的损失也可能改变。",
+    "do": "我们可以给现有计划中的资金标注「仍在积累」或「准备支取」，写清哪些支出将开始由资产承担、从何时起。把这张清单和四个指数的估值信号分开记录。",
+    "dont": "不要用年龄公式直接决定配置，也不要把一次物价或生产率发布当成积累期和支取期的分界线。",
+    "context": "事实：国内家庭消费价格与企业购销价格的当月变化不同；美国单位劳动成本较上季下降、较上年同期仍上升。推断：这些统计指标不能替个人账本回答何时开始用资产付账，也不改写今天的指数规则。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-08",
+      "expectedDataDate": "2026-12-08",
+      "fetchedAt": "2026-12-09T05:03:17.529Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-08"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-08",
+          "pe": 27.826,
+          "pb": 2.0369,
+          "fetchedAt": "2026-12-09T05:03:17.529Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 27.826,
+      "pePercentile": 0.623062015503876,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-13",
+      "pb": 2.0369,
+      "pbPercentile": 0.6094961240310077,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-13",
+      "temperature": 0.6162790697674418,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 62.3% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-08",
+      "expectedDataDate": "2026-12-08",
+      "fetchedAt": "2026-12-09T05:03:17.600Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-08"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-08",
+          "pe": 13.4762,
+          "pb": 1.3385,
+          "fetchedAt": "2026-12-09T05:03:17.600Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 13.4762,
+      "pePercentile": 0.6521317829457365,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-13",
+      "pb": 1.3385,
+      "pbPercentile": 0.20833333333333334,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-13",
+      "temperature": 0.4302325581395349,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 65.2% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-08",
+      "expectedDataDate": "2026-12-08",
+      "fetchedAt": "2026-12-09T05:03:17.433Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-08"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-08",
+          "pe": 24.9926,
+          "pb": 7.7373,
+          "fetchedAt": "2026-12-09T05:03:17.433Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 24.9926,
+      "pePercentile": 0.1254863813229572,
+      "peSampleCount": 514,
+      "peHistoryStartDate": "2016-12-13",
+      "pb": 7.7373,
+      "pbPercentile": 0.5009727626459144,
+      "pbSampleCount": 514,
+      "pbHistoryStartDate": "2016-12-13",
+      "temperature": 0.3132295719844358,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 12.5% 分位，命中“定投”区间。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-08",
+      "expectedDataDate": "2026-12-08",
+      "fetchedAt": "2026-12-09T05:03:17.643Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-08"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-08",
+          "pe": 22.3548,
+          "pb": 5.0579,
+          "fetchedAt": "2026-12-09T05:03:17.643Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 22.3548,
+      "pePercentile": 0.22577519379844962,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-13",
+      "pb": 5.0579,
+      "pbPercentile": 0.8187984496124031,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-13",
+      "temperature": 0.5222868217054264,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 22.6% 分位，命中“定投”区间。"
+    }
+  ],
+  "events": [
+    {
+      "market": "中国",
+      "headline": "11月居民消费价格同比上涨0.6%，环比下降0.2%",
+      "implication": "事实：国家统计局12月9日公布，居民消费价格指数（CPI，即一篮子消费品和服务的价格变化）同比上涨0.6%，环比下降0.2%；不含食品和能源的核心CPI同比上涨0.8%。推断：总指数不等于每户家庭的账单，食品、服务等支出结构不同，感受到的涨幅就可能不同。不能据此判断某家企业的销量，也不能替代家庭自己的开支记录。",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html"
+    },
+    {
+      "market": "中国",
+      "headline": "11月工业出厂价格较上月下降，购进价格较上月上涨",
+      "implication": "事实：国家统计局公布，工业生产者出厂价格（PPI，即工业品第一次出售的价格）同比上涨5.3%、环比下降0.3%；工业生产者购进价格，即工厂买原材料等投入品的价格，同比上涨8.4%、环比上涨0.4%。推断：对买入成本上升而售价不能跟上的企业，利润空间可能收窄。不过两份指数覆盖的商品、权重和企业都不相同，不能用二者相减估算A股利润率。",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html"
+    },
+    {
+      "market": "美国",
+      "headline": "三季度非农商业劳动生产率环比折年增4.9%，单位劳动成本降2.0%",
+      "implication": "事实：美国劳工统计局12月8日美东时间发布修订值。非农商业部门每工时产出环比折年增长4.9%，每单位产出所需的劳动报酬环比折年下降2.0%；单位劳动成本同比仍上涨1.8%。推断：生产同样单位的产出，平均用工成本较上季下降，为观察企业成本提供一项线索；不是工资普遍下降，也不能据此预测美股利润或利率决定。",
+      "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-09:3311602493",
+    "sourceType": "book",
+    "title": "只考虑三大投资要素，只使用三大投资工具",
+    "sourceName": "《简单致富》",
+    "author": "J.L. 柯林斯",
+    "locator": "《简单致富》第十章，完整章（从财富阶段、风险容忍度和投资期限，到股票、债券、现金）",
+    "sourceUrl": "#local-source-not-published",
+    "sourceLabel": "打开本地原书",
+    "summary": "柯林斯先问财富阶段、风险容忍度和投资期限，再谈投资工具。积累与支取不是年龄带来的身份变化，而是钱的流向发生变化。股票、债券和现金各有任务：长期增长、尝试缓和波动、应付用钱。工具少，仍要理解承担的是哪种风险。",
+    "takeaways": [
+      "阶段看净现金流。工资或经营收入还能覆盖生活并留下结余时，资产可以继续积累；支出开始靠资产承担时，价格下跌可能和取钱同时发生。换工作、休整和复工都可能改变这个条件。",
+      "期限和容忍度要一起看。现金能处理近期付款，却会受物价上涨侵蚀；债券可能缓和组合波动，但不是保本承诺；宽基股票承担长期增长任务，不适合给特定日期的付款做保证。",
+      "独立自由保证金的价值是为收入中断或主动休整保留选择。当年美国低利率、产品费率和存款安排属于作者的写作背景，不能变成今天的现金上限或跨境账户用法。"
+    ],
+    "fit": [
+      "FIRE · 看清从积累到支取何时发生",
+      "资产配置 · 先定工具的用途",
+      "风险控制 · 把心理意愿和财务能力分开"
+    ],
+    "concept": {
+      "title": "风险承受能力：下跌时还能按时付账",
+      "explanation": "风险承受意愿是我们肯不肯面对下跌；风险承受能力是下跌发生时，必需开支还能不能照付。假如一笔钱下个月就要支付房租，跌了也不能等它涨回来，波动就可能造成实际付款缺口。",
+      "applicability": "适用于有明确或可估计期限的资金。先记付款时点、可用余额与仍能到账的收入，再做下跌或收入中断的情景检查。资金已标作长期，也要看是否存在提前支取的可能。",
+      "misconception": "年龄相同不代表可以承担同样波动。把钱放在银行销售的产品里也不等于它是存款。美国联邦存款保险公司保障合资格存款，不保障货币市场共同基金；中国存款保险按本地条例识别被保险存款，基金不能沿用该保障或美国账户规则。"
+    },
+    "quote": "根本没有完全无风险的投资。",
+    "application": "居民消费价格统计适合做参照，不能代替我们要付的房租、医疗和照护费用。用已有账单估计支取期所需金额，再判断哪些资金能等待市场恢复。",
+    "dont": "不要照搬作者当年的美国基金、低利率判断或年龄公式，也不要把一项工具承担的任务误当成表现保证。",
+    "images": [
+      {
+        "filename": "reading-money-purposes.png",
+        "alt": "一个木制收纳盒分三格，依次摆放绿苗、灰蓝积木和装有空白账单的信封",
+        "caption": "三个工具对应三种用途。格子大小不表示配置比例，图中没有行情数据。",
+        "steps": [
+          "绿苗：股票对应期限较长、能承受市值波动的增长资金。",
+          "积木：债券可作为组合中的缓冲；作用取决于利率、信用、期限和产品结构。",
+          "账单信封：要付款时关注现金是否按时可用；货币基金与银行存款的赎回和保障不同。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "雪球基金指数估值中心",
+      "url": "https://danjuanapp.com/djmodule/value-center",
+      "accessedAt": "2026-12-09T05:03:17.529Z",
+      "dataDate": "2026-12-08",
+      "metricDefinition": "静态 PE/PB，按近10年同口径历史样本在本地重算分位。逐指数抓取时点见下方审计。"
+    },
+    {
+      "label": "上交所年度休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "accessedAt": "2026-12-09T05:03:08Z",
+      "dataDate": "2026-12-08／2026-12-09",
+      "metricDefinition": "年度现货交易日与休市安排"
+    },
+    {
+      "label": "深交所年度休市通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-12-09T05:03:08Z",
+      "dataDate": "2026-12-08／2026-12-09",
+      "metricDefinition": "年度现货交易日与休市安排"
+    },
+    {
+      "label": "Nasdaq 交易日历",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "accessedAt": "2026-12-09T05:03:08Z",
+      "dataDate": "2026-12-08／2026-12-09",
+      "metricDefinition": "常规交易时段、休市与提前收盘安排"
+    },
+    {
+      "label": "NYSE 交易日历",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessedAt": "2026-12-09T05:03:08Z",
+      "dataDate": "2026-12-08／2026-12-09",
+      "metricDefinition": "常规交易时段、休市与提前收盘安排"
+    },
+    {
+      "label": "国家统计局：11月居民消费价格",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+      "accessedAt": "2026-12-09T05:05:52Z",
+      "dataDate": "2026-11",
+      "metricDefinition": "全国 CPI 同比、环比及剔除食品能源的核心 CPI，同比基于官方统计口径；12月9日发布。"
+    },
+    {
+      "label": "国家统计局：11月工业生产者价格",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+      "accessedAt": "2026-12-09T05:05:52Z",
+      "dataDate": "2026-11",
+      "metricDefinition": "全国工业出厂和购进价格两个统计序列，分别列同比与环比；12月9日发布。"
+    },
+    {
+      "label": "美国劳工统计局：三季度生产率与成本修订",
+      "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "accessedAt": "2026-12-09T05:05:52Z",
+      "dataDate": "2026-Q3",
+      "metricDefinition": "非农商业部门季度环比季调折年率、单位劳动成本同比；12月8日美东时间发布。"
+    },
+    {
+      "label": "《简单致富》第十章（本地原书）",
+      "url": "#local-source-not-published",
+      "accessedAt": "2026-12-09T05:05:52Z",
+      "dataDate": "书籍第10章",
+      "metricDefinition": "本地原书及同章解析文本；不把原书美国账户和历史示例当作当前条件。"
+    },
+    {
+      "label": "司法部国家行政法规库：《存款保险条例》",
+      "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=419",
+      "accessedAt": "2026-12-09T05:05:52Z",
+      "dataDate": "访问日核对",
+      "metricDefinition": "中国投保机构吸收的被保险存款范围与偿付条件。"
+    },
+    {
+      "label": "美国联邦存款保险公司：FDIC 保障问答",
+      "url": "https://edie.fdic.gov/fdic_info.html",
+      "accessedAt": "2026-12-09T05:05:52Z",
+      "dataDate": "访问日核对",
+      "metricDefinition": "美国合资格存款与非存款投资产品的保障边界。"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}
