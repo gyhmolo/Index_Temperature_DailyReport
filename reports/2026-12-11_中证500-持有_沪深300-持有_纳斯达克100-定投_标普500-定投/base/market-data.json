@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:05:30Z",
+  "title": "每日指数估值与行动提醒",
+  "marketDay": {
+    "aShare": true,
+    "description": "A 股交易日；四项估值均取中美市场各自最近已完成的 12 月 10 日交易。"
+  },
+  "advice": {
+    "book": "《指数基金投资指南》第5章：定投回报应按现金流计算（PDF 235–238、253–258 页）",
+    "principle": "期末市值包含我们转入的本金。比较不同定投规则时，外部可投入资金、到账时点和比较终点要相同；没有买入的现金也算组合资产。",
+    "do": "我们可以把现有定投流水分成转入金额、发生日期、已买入金额和待投现金。若要比较定额与估值规则，用同一份流水再算一次，不改既定执行预算。",
+    "dont": "不要把多投入得来的余额当作策略收益，也不要因为国内短期资金操作或美国债务总额变化就增加投入预算。",
+    "context": "事实：人民银行的公告给出一笔隔夜操作的规模；美联储的账户统计显示政府和私人部门的债务增速并不同步。推断：总量不能替代构成，账户余额也不能替代对转入本金与回报的拆分。"
+  },
+  "indices": [
+    {
+      "code": "SH000905",
+      "name": "中证500",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-10",
+      "expectedDataDate": "2026-12-10",
+      "fetchedAt": "2026-12-11T05:04:00.906Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-10"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-10",
+          "pe": 27.9614,
+          "pb": 2.0469,
+          "fetchedAt": "2026-12-11T05:04:00.906Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 27.9614,
+      "pePercentile": 0.6308139534883721,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 2.0469,
+      "pbPercentile": 0.6191860465116279,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.625,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 63.1% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "SH000300",
+      "name": "沪深300",
+      "status": "valid",
+      "delayed": false,
+      "action": "持有",
+      "dataDate": "2026-12-10",
+      "expectedDataDate": "2026-12-10",
+      "fetchedAt": "2026-12-11T05:04:00.862Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-10"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-10",
+          "pe": 13.4553,
+          "pb": 1.3365,
+          "fetchedAt": "2026-12-11T05:04:00.862Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 13.4553,
+      "pePercentile": 0.6501937984496124,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 1.3365,
+      "pbPercentile": 0.2063953488372093,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.4282945736434109,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 65.0% 分位，命中“持有”区间。"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-10",
+      "expectedDataDate": "2026-12-10",
+      "fetchedAt": "2026-12-11T05:04:00.949Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-10"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-10",
+          "pe": 24.1779,
+          "pb": 7.5185,
+          "fetchedAt": "2026-12-11T05:04:00.949Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 24.1779,
+      "pePercentile": 0.07684824902723736,
+      "peSampleCount": 514,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 7.5185,
+      "pbPercentile": 0.4659533073929961,
+      "pbSampleCount": 514,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.27140077821011677,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 7.7% 分位，命中“定投”区间。"
+    },
+    {
+      "code": "SP500",
+      "name": "标普500",
+      "status": "valid",
+      "delayed": false,
+      "action": "定投",
+      "dataDate": "2026-12-10",
+      "expectedDataDate": "2026-12-10",
+      "fetchedAt": "2026-12-11T05:04:00.819Z",
+      "source": "雪球基金（近10年历史样本，项目本地重算分位）",
+      "metricDefinition": "静态 PE/PB；近10年历史样本本地重算分位",
+      "calculationMethod": "latest_completed_day",
+      "sourceDelayedAtCutoff": false,
+      "retryCount": 0,
+      "observationDates": [
+        "2026-12-10"
+      ],
+      "observations": [
+        {
+          "dataDate": "2026-12-10",
+          "pe": 21.6687,
+          "pb": 4.9144,
+          "fetchedAt": "2026-12-11T05:04:00.819Z",
+          "source": "雪球基金"
+        }
+      ],
+      "pe": 21.6687,
+      "pePercentile": 0.18313953488372092,
+      "peSampleCount": 516,
+      "peHistoryStartDate": "2016-12-12",
+      "pb": 4.9144,
+      "pbPercentile": 0.7839147286821705,
+      "pbSampleCount": 516,
+      "pbHistoryStartDate": "2016-12-12",
+      "temperature": 0.4835271317829457,
+      "delayReasons": [],
+      "reason": "当前 PE 位于近10年历史的 18.3% 分位，命中“定投”区间。"
+    }
+  ],
+  "events": [
+    {
+      "market": "A 股｜经济政策",
+      "headline": "中央经济工作会议部署 2027 年经济工作",
+      "implication": "事实：12 月 9 日至 10 日召开的会议把扩大内需和就业优先放在突出位置，提出支持消费扩容提质、促进投资止跌回稳。推断：如果政策落地并转化成新增购买与订单，可能支持相关企业营收；不能据此判断实施规模、利润增幅或指数方向。",
+      "url": "https://www.mee.gov.cn/ywdt/szyw/202612/t20261210_1189205.shtml"
+    },
+    {
+      "market": "A 股｜短期资金",
+      "headline": "人民银行开展 2560 亿元隔夜逆回购",
+      "implication": "事实：12 月 11 日，人民银行通过隔夜逆回购向参与机构提供一晚资金，中标 2560 亿元，利率 1.25%。推断：它影响银行之间的短期资金供给；中标额不是扣除到期资金后的净额，也不是企业贷款利率。",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121108493130809/index.html"
+    },
+    {
+      "market": "美股｜资产负债表",
+      "headline": "美国三季度债务增速回升，居民净财富下降",
+      "implication": "事实：美联储 12 月 10 日公布，三季度美国非金融部门债务增速由 5.2% 升至 6.6%（季调年率，即把当季速度折算成年率），主因是政府债务加快；居民与非营利机构净财富减少 1.3 万亿美元。推断：总债务加速不等于家庭和企业加快借款；净财富下滑是消费风险的观察项，不等于当期支出同幅下降。",
+      "url": "https://www.federalreserve.gov/RELEASES/z1/current/recent_developments.htm"
+    }
+  ],
+  "reading": {
+    "status": "live",
+    "selectionId": "2026-12-11:3244639112",
+    "sourceType": "book",
+    "title": "如何买卖指数基金：懒人定投法",
+    "sourceName": "《指数基金投资指南》",
+    "author": "银行螺丝钉",
+    "locator": "第5章，PDF 202-261页",
+    "sourceUrl": "#local-source-not-published",
+    "sourceLabel": "打开本地原书",
+    "summary": "作者把定投拆成两个设置：何时投入和投入多少。他把固定日期投入作为基础，再讨论按估值暂停或变更金额。可迁移的是用现金流约束计划；书中的回测和金额示例没有证明这个项目的规则更有效。",
+    "takeaways": [
+      "发薪后的可支配结余和已经备好的存量资金是两类钱；同样分批买入，等待期间的现金风险和机会成本不同。",
+      "投入日期不同，每笔资金在市场里停留的时间就不同。累计利润除以累计投入能描述简单累计回报，不能当作年化回报。",
+      "作者的不定额示例在不同规则下用了不同本金；比较策略时需计入待投资金、分红、交易费和税费，不能从期末市值高低单独推出规则胜负。"
+    ],
+    "fit": [
+      "定投研究：拆开总投入与买入规则",
+      "账户复盘：辨别本金流入与投资回报",
+      "跨市场比较：先统一币种与制度条件"
+    ],
+    "concept": {
+      "title": "资金加权收益率",
+      "explanation": "期末余额更高，是策略更好，还是转进去的钱更多？资金加权收益率用实际转入、转出的金额和日期，加上同一终点的净资产，找出能解释这些现金流的一条年化回报率。账户内换现金和基金不是外部转入转出。",
+      "applicability": "复盘自身账户时，需要交易外的收付流水、期末净资产及统一币种；比较规则时还须对齐期初资产、到账金额、日期和终点。境内基金按现行合同与披露核对申赎、到账和费用；美国传统与罗斯个人退休账户的提款税务不同，不能直接套到境内账户。以人民币支出为目标的比较还须计入汇率与换汇成本。",
+      "misconception": "资金加权年化不是指数涨幅，不可把短期算出的年率当成未来一年的收益。低市盈率历史排名也不等于短期价格会上涨，不能继承书中针对特定指数和区间的回测结果。"
+    },
+    "quote": "定投需要确定两个因素：定投的时间和定投的金额。",
+    "application": "今天的美股定投标签由已完成交易日市盈率在自身历史中的位置触发。它只为记录规则提供分类，不会为同一份外部现金增加可用本金。",
+    "dont": "不要把待投现金从对照组删掉，也不要按书中的旧费率、频率案例或放大金额公式直接变更预算。",
+    "images": [
+      {
+        "filename": "reading-matched-cashflows.png",
+        "alt": "双格插画：左格投入不等；右格在同一时间口径下同时看投资罐与现金盘。",
+        "caption": "示意图。左格提醒期末罐中更多可能只是投入多；右格提醒比较时要把投资和没投入的现金一起看。道具不代表真实数据。",
+        "steps": [
+          "记录相同的期初资产、每次从账户外转进或转出的金额和日期。",
+          "把未投资的现金和利息、份额净值、分红及实际费用放回同一个比较口径。",
+          "在同一日期和币种下看期末净资产；需要看个人年化时，再按外部现金流日期计算。"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "雪球基金静态 PE/PB 历史估值",
+      "url": "https://danjuanapp.com/djmodule/value-center",
+      "accessedAt": "2026-12-11T05:04:00.906Z",
+      "dataDate": "2026-12-10",
+      "metricDefinition": "使用最新已完成交易日静态 PE/PB；用来源近十年可校验样本本地重算分位；仅 PE 分位决定行为"
+    },
+    {
+      "label": "中央经济工作会议通稿（生态环境部转载中国政府网）",
+      "url": "https://www.mee.gov.cn/ywdt/szyw/202612/t20261210_1189205.shtml",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2026-12-09 至 2026-12-10",
+      "metricDefinition": "会议对 2027 年经济工作部署；不是已兑现的支出和盈利数据"
+    },
+    {
+      "label": "中国人民银行公开市场业务交易公告第241号",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026121108493130809/index.html",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2026-12-11",
+      "metricDefinition": "隔夜逆回购单次中标额和操作利率，不是净投放"
+    },
+    {
+      "label": "美联储 Z.1《美国金融账户》三季度发布",
+      "url": "https://www.federalreserve.gov/RELEASES/z1/current/recent_developments.htm",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "截至 2026-09-30；美国东部时间 2026-12-10 发布",
+      "metricDefinition": "居民及非营利机构总资产减总负债；非金融债务增速为季调年率"
+    },
+    {
+      "label": "《指数基金投资指南》第5章",
+      "url": "#local-source-not-published",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "第5章，PDF 202–261 页",
+      "metricDefinition": "完整章节精读；例子、历史回测、税费和到账说明按成书时语境理解"
+    },
+    {
+      "label": "美国证监会投资者教育站：定额定投定义",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "术语口径",
+      "metricDefinition": "等额、定期，不依行情涨跌改变表定金额"
+    },
+    {
+      "label": "美国金融业监管局：资金加权与时间加权回报释义",
+      "url": "https://www.finra.org/sites/default/files/2023-11/sr-finra-2023-016.pdf#page=75",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2023-11，脚注29",
+      "metricDefinition": "术语口径参考，不用提案作为生效规则"
+    },
+    {
+      "label": "证监会《公开募集证券投资基金销售费用管理规定》",
+      "url": "https://www.csrc.gov.cn/csrc/c101954/c7606091/content.shtml",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2026-01-01 起施行",
+      "metricDefinition": "境内基金销售费用制度边界；实际申赎及税费查当期产品、账户披露"
+    },
+    {
+      "label": "美国国税局：传统与罗斯个人退休账户",
+      "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "访问时有效说明",
+      "metricDefinition": "个人退休账户按类型区分税务和提款条件，不等同于境内基金账户"
+    },
+    {
+      "label": "上交所年度休市安排",
+      "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2026",
+      "metricDefinition": "A 股常规交易日与法定休市；十二月十一日为交易日，午间取前一收盘日"
+    },
+    {
+      "label": "深交所年度休市通知",
+      "url": "https://www.szse.cn/disclosure/notice/general/t20251222_618087.html",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2026",
+      "metricDefinition": "A 股常规交易日与法定休市；十二月十一日为交易日，午间取前一收盘日"
+    },
+    {
+      "label": "Nasdaq 交易日历",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2026",
+      "metricDefinition": "美国东部时间常规交易日与节假日；感恩节休市，次日提前收盘，仍为已完成交易日"
+    },
+    {
+      "label": "NYSE 交易日历",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessedAt": "2026-12-11T05:05:30Z",
+      "dataDate": "2026",
+      "metricDefinition": "美国东部时间常规交易日与节假日；感恩节休市，次日提前收盘，仍为已完成交易日"
+    }
+  ],
+  "disclaimer": "规则结果不构成个性化投资建议。"
+}

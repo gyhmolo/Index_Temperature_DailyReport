@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sourceReport": "daily/2026-12-11_中证500-持有_沪深300-持有_纳斯达克100-定投_标普500-定投/base",
+  "repository": "gyhmolo/Index_Temperature_DailyReport",
+  "branch": "main",
+  "publishedAt": "2026-12-11T05:08:26.909Z",
+  "localPathsRemoved": true,
+  "files": [
+    {
+      "path": "assets/feature-reading.css",
+      "sha256": "3bc2bcb4382728c8619f793422aa87c54c9c1cd066767ad8f786026dec2fb342",
+      "bytes": 2513
+    },
+    {
+      "path": "assets/reading-matched-cashflows.png",
+      "sha256": "f061f299c1c1c1c1faeeccfb6bfb6d41ae6baf9903e0513520f14a9bf5b2cb86",
+      "bytes": 2751706
+    },
+    {
+      "path": "assets/report.css",
+      "sha256": "e8ab493b6e8c27622dd300ca8b51eb9749f03a1df49645621078f2be0f7c8adc",
+      "bytes": 5551
+    },
+    {
+      "path": "index.html",
+      "sha256": "0ec3876e40fcaf8248dd4b4a3af687f8c805b0457af3fdf64db708bd229ebe51",
+      "bytes": 11592
+    },
+    {
+      "path": "market-data.json",
+      "sha256": "b32c41459c8a9ad38452ff8c63cecab5dc466c8620a8651620c00efd5108b6e7",
+      "bytes": 16371
+    },
+    {
+      "path": "sources.md",
+      "sha256": "c1ba46406ccaafe9df8bfd228f8e802c519f05e0bc996c491a3d223dea743222",
+      "bytes": 7075
+    },
+    {
+      "path": "summary.md",
+      "sha256": "6ca0f8b944bb0f71ad125f91887dcad9f74ed6bd5abd77623d5d7b376068cab9",
+      "bytes": 1967
+    }
+  ]
+}
